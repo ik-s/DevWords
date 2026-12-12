@@ -1,0 +1,241 @@
+abstract 앱스트랙트
+abstraction
+access
+adapter
+analysis
+anonymous
+argument
+assembler
+assembly 어셈블리
+ast 에이에스티
+async 어싱크 에이싱크
+attribute
+await 어웨이트
+balance
+base
+block
+bool
+boolean 불리언
+break 브레이크
+builder
+bytecode 바이트코드
+callback 콜백
+case
+cast
+catch
+challenge
+change
+char
+character
+class
+clojure
+closure 클로저
+cobol 코볼
+code
+collection
+comment
+compiled
+compiler 컴파일러
+composite
+condition
+const 콘스트
+constant
+constructor 컨스트럭터
+continue 컨티뉴
+control
+cpp 씨피피 씨플플 씨플러스플러스
+csharp 씨샵 씨샤프
+dao 디에이오
+dart 다트
+decorator 데코레이터
+default
+define
+delegate 델리게이트
+delete
+dependency
+destructor 디스트럭터
+development
+double
+driver
+dry
+dto 디티오
+element
+elixir 엘릭서
+else 엘스
+encapsulation
+entry
+enum 이넘 이늄
+erlang 얼랭
+example
+except 익셉트
+export 익스포트
+expression
+extends 익스텐즈
+extension
+facade
+factory
+failure
+false
+field
+file
+final 파이널
+finally 파이널리
+flag
+float 플로트
+for
+foreach 포이치
+fortran 포트란
+function 펑션
+garbage
+gc 지씨
+generic 제네릭
+getter 게터
+global
+golang 고랭
+handler
+haskell 하스켈
+host
+immutable 이뮤터블
+implementation
+implements 임플리먼츠
+import 임포트
+include 인클루드
+inheritance 인헤리턴스
+init
+initialize
+initiate
+injection
+instance 인스턴스
+int 인트
+interface
+interpreter 인터프리터
+inversion
+io
+java 자바
+javascript 자바스크립트
+jit 제이아이티
+julia 줄리아
+key
+keyword
+kotlin 코틀린
+lambda 람다
+level
+lexer 렉서
+line
+link
+linker 링커
+listener
+literal
+llvm 엘엘브이엠
+local
+logic
+long
+loop
+lua 루아
+machine
+management
+matlab 매트랩
+member
+metadata
+method
+module
+monitor
+mutable
+mvc 엠브이씨 엠브이시
+mvvm 엠브이브이엠
+name
+namespace 네임스페이스
+nested
+network
+networking
+new
+None
+null
+nullptr 널포인터
+number
+object
+objectivec 오브젝티브씨
+observer
+ocaml 오캐멀
+oop 오오피
+operand
+operation
+operator
+optimizer
+optional 옵셔널
+overload 오버로드
+override 오버라이드
+package
+parameter
+parser 파서
+perl
+php 피에이치피
+platform
+polymorphism 폴리모피즘
+precedence
+private 프라이빗
+program
+project
+promise 프로미스
+property
+protected 프로텍티드
+protocol
+prototype 프로토타입
+proxy
+public 퍼블릭
+python 파이썬 파이선
+reader
+reference
+require 리콰이어
+return 리턴
+ruby 루비
+rust 러스트
+scala 스칼라
+scope
+search
+self
+semantic
+sequence
+setter 세터
+short
+signed
+singleton 싱글턴 싱글톤
+solid
+space
+statement
+static 스태틱
+strategy
+string 스트링
+struct 스트럭트 스트럭처
+super
+support
+swift 스위프트
+switch
+syntax
+testcase
+text
+this
+throw
+timer
+tokenizer 토크나이저
+true
+try
+type
+typealias 타입앨리어스
+typescript 타입스크립트
+undefined 언디파인드
+unsigned 언사인드
+user
+using
+value
+variable
+visitor
+void 보이드
+volatile 볼러타일
+wasm 와즘
+webassembly 웹어셈블리
+while
+work
+writer
+yield 일드
+zig

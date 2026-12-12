@@ -1,0 +1,134 @@
+also
+annotation 어노테이션
+apply
+ArrayDeque
+Arrays
+asList
+autowired 오토와이어드
+bean
+BigDecimal
+BigInteger
+BufferedReader 버퍼드리더
+BufferedWriter
+charAt
+collect
+Collectors
+companion
+Comparable 컴퍼러블
+Comparator 컴퍼레이터
+compareTo 컴페어투
+CompletableDeferred
+CompletableFuture
+ConcurrentHashMap
+configuration 컨피규레이션
+controller 컨트롤러
+copyOf
+delay
+deserialization
+distinct
+entity 엔티티
+EntityManager
+equals 이퀄스
+executor
+ExecutorService
+filterNotNull
+flatMap 플랫맵
+flow
+fun
+GetMapping
+gradle 그래들 그레이들
+groupingBy
+hashCode 해시코드
+hibernate 하이버네이트
+IllegalArgumentException
+infix
+InputStreamReader
+Integer
+IOException
+jar
+javac 자바씨
+javadoc 자바독
+jdbc 제이디비씨
+jdk 제이디케이
+joining
+jpa 제이피에이
+JpaRepository
+jre 제이알이
+junit 제이유닛
+jvm 제이브이엠
+lateinit
+launch
+let
+limit
+LinkedHashMap
+LinkedHashSet
+listOf
+lombok 롬복
+mapNotNull
+mapOf
+mapToInt
+maven 메이븐
+mockito 모키토
+MutableList
+mutableListOf
+MutableMap
+mybatis 마이바티스
+nextInt
+nextLine
+nullable
+NullPointerException
+ofNullable
+orElse
+parallelStream
+parseInt 파스인트
+parseLong
+PathVariable
+persistence
+PostMapping
+println 프린트엘엔
+PriorityQueue 프라이어리티큐
+reflection
+reified
+repository 리포지토리 레포지토리
+RequestBody
+RequestMapping
+ResponseEntity
+RestController
+runBlocking
+runnable
+Scanner 스캐너
+sealed
+serializable
+serialization
+service
+servlet 서블릿
+setOf
+skip
+spring 스프링
+springboot 스프링부트
+stream
+StringBuffer
+StringBuilder 스트링빌더
+StringJoiner
+StringTokenizer
+substring 서브스트링
+suspend
+synchronized 싱크로나이즈드
+System
+ThreadLocal
+toCharArray
+toList
+toLowerCase
+tomcat 톰캣
+toSet
+toString 투스트링
+toUpperCase
+transactional 트랜잭셔널
+TreeSet
+trim
+use
+val
+valueOf
+var
+when
+withContext

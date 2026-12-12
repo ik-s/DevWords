@@ -1,0 +1,61 @@
+acl 에이씨엘
+aes 에이이에스
+argon2
+asymmetric
+audit
+auth
+authentication
+authorization
+base64 베이스육십사
+bcrypt 비크립트
+certificate
+cipher
+ciphertext
+confidentiality
+credential
+csp
+csrf 씨에스알에프
+decryption
+des
+digest
+ecc
+encryption
+escaping
+hmac 에이치맥
+iam 아이에이엠
+integrity
+jwt 제이더블유티 제이더블류티
+md5 엠디파이브
+mfa 엠에프에이
+nonce
+oauth 오어스 오에이유티에이치
+oidc 오아이디씨
+otp 오티피
+owasp 오와스프
+passkey 패스키
+password
+plaintext
+policy
+privacy
+private_key
+privilege
+public_key
+rbac 알백
+risk
+rsa 알에스에이
+salt
+sandbox 샌드박스
+sanitization
+scrypt
+secret
+sha
+sha256 에스에이치에이이오육
+signature
+sso 에스에스오
+ssrf 에스에스알에프
+symmetric
+threat
+totp
+validation
+vulnerability
+xss 엑스에스에스

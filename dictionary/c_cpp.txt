@@ -1,0 +1,126 @@
+abort
+accumulate
+adjacent_find
+argc
+argv
+assert
+atof
+atoi
+atol
+auto
+bind
+bsearch
+calloc 캘록
+cbegin
+cend
+cerr
+cin 씨인
+clang 클랭
+cmake 씨메이크
+const_cast
+const_iterator
+constexpr 콘스트익스프르
+copy
+count_if
+cout 씨아웃
+dynamic_cast
+emplace_front
+endl 엔드엘
+errno
+exit
+explicit
+fclose 에프클로즈
+fgets 에프겟츠
+fill
+find_if
+fopen 에프오픈
+forward
+fprintf
+fputs
+fread
+free
+friend
+fscanf
+fseek
+ftell
+fwrite
+gcc 지씨씨
+gdb 지디비
+getchar
+getline 겟라인
+ifstream
+inline
+int32_t
+int64_t
+iostream 아이오스트림
+main
+make_pair
+make_shared
+make_unique
+makefile 메이크파일
+malloc 말록 멀록
+max_element
+memcmp
+memcpy 멤카피
+memmove
+memset 멤셋
+min_element
+move
+noexcept
+ofstream
+pair
+perror
+pointer
+printf 프린트에프
+putchar
+puts
+qsort
+raii 알에이아이아이
+rand
+rbegin
+realloc 리얼록
+reinterpret_cast
+remove_if
+rend
+rewind
+scanf 스캔에프
+shared_ptr
+size_t
+sizeof 사이즈오브
+snprintf
+sprintf 에스프린트에프
+srand
+static_cast
+std
+stdio
+stdlib
+stl 에스티엘
+strcat
+strchr
+strcmp 스트링컴페어
+strcpy 스트링카피
+strcpy_s
+strdup
+stringstream
+strlen 스트링렝스
+strncmp
+strncpy
+strstr
+strtok
+strtol
+template 템플릿
+tie
+transform
+typedef 타입데프
+typename
+uint16_t
+uint32_t
+uint64_t
+uint8_t 유인트팔
+unique
+unique_ptr
+valgrind 발그라인드
+virtual
+wchar
+wchar_t
+weak_ptr

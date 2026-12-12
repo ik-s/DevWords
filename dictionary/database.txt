@@ -1,0 +1,137 @@
+acid 에이씨아이디
+airflow 에어플로우
+alter
+analyze
+and
+as
+asc
+avg
+backup
+between
+candidate
+cardinality
+cascade
+cassandra 카산드라
+check
+coalesce 코얼레스
+column
+commit 커밋
+connection
+constraint
+create
+crud 크루드 씨알유디
+cte 씨티이
+cursor
+database
+datasource
+dbms 디비엠에스
+dcl
+ddl 디디엘
+denormalization
+dense_rank
+desc
+dirty_read
+dml 디엠엘
+drop
+dynamodb 다이나모디비
+eager
+elasticsearch 엘라스틱서치
+erd 이알디
+etl 이티엘
+exists
+explain
+firebase 파이어베이스
+firestore 파이어스토어
+flink 플링크
+foreign
+foreign_key
+from
+full
+grant
+group
+groupBy
+hadoop 하둡
+having
+inner
+into
+is
+isolation
+jdbcTemplate
+lag
+lazy
+lead
+like
+mariadb 마리아디비
+migration 마이그레이션
+mongodb 몽고디비
+mvcc 엠브이씨씨
+mysql 마이에스큐엘 마이시퀄
+natural
+neo4j 네오포제이
+normalization
+nosql 노에스큐엘
+not
+nullif
+offset
+olap 올랩
+oltp
+on
+optimistic
+or
+oracle
+order
+orderBy
+orm 오알엠
+outer
+over
+pagination 페이지네이션
+parquet 파케
+partitioning 파티셔닝
+pessimistic
+phantom_read
+pool
+postgres 포스트그레스
+postgresql 포스트그레에스큐엘 포스트그레스큐엘 포스트그레시퀄
+preparedStatement
+primary
+primary_key
+prisma 프리즈마
+procedure
+query
+rank
+rdbms 알디비엠에스
+read_committed
+redis 레디스
+references
+relation
+rename
+repeatable_read
+replica 레플리카
+restore
+restrict
+returning
+revoke
+rollback 롤백
+row
+row_number
+savepoint 세이브포인트
+schema 스키마
+shard
+sharding 샤딩
+snapshot 스냅샷
+spark 스파크
+sql 에스큐엘
+sqlite 에스큐엘라이트 스퀄라이트
+subquery 서브쿼리
+supabase 수파베이스
+superkey
+table
+tcl
+transaction 트랜잭션
+trigger
+truncate
+update
+upsert 업서트
+view
+warehouse
+where

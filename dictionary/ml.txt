@@ -1,0 +1,177 @@
+accuracy
+action
+activation
+adam
+agent
+ai
+arange
+argmax 아그맥스
+argmin
+argwhere
+attention 어텐션
+auc
+augmentation
+autograd 오토그라드
+axis
+backpropagation 백프로퍼게이션
+backward
+batch
+batchnorm 배치놈
+bert
+bias
+broadcasting 브로드캐스팅
+channel
+classification
+clustering 클러스터링
+cnn 씨엔엔
+concatenate
+confusion_matrix
+convolution 컨볼루션
+corpus 코퍼스
+cosine
+cross_entropy
+cuda 쿠다
+cudnn 쿠디엔엔
+cv
+DataFrame 데이터프레임
+DataLoader 데이터로더
+decision_tree
+decoder 디코더
+dense
+descent
+describe
+diffusion
+dl
+dropna
+dropout 드롭아웃
+dtype
+einsum
+embedding 임베딩
+encoder 인코더
+epoch 에포크 에폭
+evaluate
+eye
+f1 에프원
+feature
+figure
+fillna
+fine_tuning 파인튜닝
+fit
+flatten
+gan 지에이엔
+gelu
+gpt 지피티
+gradient 그래디언트 그라디언트
+gru
+hidden
+histogram
+hstack 에이치스택
+huggingface 허깅페이스
+hyperparameter
+iloc
+inference 인퍼런스
+info
+iteration
+jax
+keras 케라스
+kmeans 케이민즈
+knn 케이엔엔
+langchain 랭체인
+layer
+layernorm 레이어놈
+learning_rate
+linspace
+llm 엘엘엠
+loc
+logistic
+lora
+loss
+lstm 엘에스티엠
+mae
+matmul 맷멀
+matplotlib 맷플롯립
+mean
+median
+ml
+model
+momentum
+mse 엠에스이
+multihead
+ndarray 엔디어레이
+neuron
+nlp 엔엘피
+no_grad
+numpy 넘파이
+ones
+onnx 온닉스
+opencv 오픈씨브이
+output 아웃풋
+overfitting 오버피팅
+pandas 판다스
+pca 피씨에이
+percentile
+pivot_table
+plot
+pooling
+positional_encoding
+precision
+predict
+prediction
+preprocessing
+pretraining 프리트레이닝
+prompt 프롬프트
+pytorch 파이토치
+quantization 퀀타이제이션
+rag 알에이지
+random_forest 랜덤포레스트
+recall
+regularization
+reinforcement
+relu 렐루 릴루
+requires_grad
+reranker 리랭커
+reshape 리셰이프 리쉐이프
+resnet 레스넷
+retrieval
+reward
+rmse
+rnn 알엔엔
+roc
+scatter
+scipy 사이파이
+seaborn 시본
+self_attention 셀프어텐션
+series
+sgd 에스지디
+shape
+sigmoid 시그모이드
+similarity
+sklearn 에스케이런 사이킷런
+softmax 소프트맥스
+sort_values
+squeeze
+standardization
+stride
+subplot
+svd 에스브이디
+svm 에스브이엠
+tanh
+target
+temperature
+tensor 텐서
+tensorflow 텐서플로 텐서플로우
+tokenization 토크나이제이션
+top_k
+top_p
+train
+training
+transformer 트랜스포머
+underfitting 언더피팅
+unsqueeze
+vae
+vocabulary
+vstack 브이스택
+xgboost 엑스지부스트
+yolo 욜로
+zero_grad
+zeros

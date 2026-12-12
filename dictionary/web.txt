@@ -1,0 +1,220 @@
+absolute
+addEventListener 애드이벤트리스너
+ajax 에이잭스
+allSettled
+angular 앵귤러
+animation
+appendChild
+assign
+axios 액시오스 악시오스
+babel 바벨
+background
+body
+bom 비오엠
+bootstrap 부트스트랩
+border
+bun
+button
+call
+canvas 캔버스
+checkbox
+children
+chunk
+classList
+className
+clearInterval
+clearTimeout
+color
+component 컴포넌트
+computed
+concat
+console
+consumer
+cors 코르스
+createContext
+createElement
+createRoot
+csr 씨에스알
+css 씨에스에스 시에스에스
+cypress 사이프러스
+dataset 데이터셋
+debounce 디바운스
+deno
+destructuring 디스트럭처링
+display
+div
+document 도큐먼트
+dom 디오엠
+emit
+entries
+eslint 이에스린트
+eventLoop
+every
+exclude
+express 익스프레스
+extract
+fetch 페치
+findIndex
+flex
+flexbox 플렉스박스
+form
+forwardRef
+fragment 프래그먼트
+freeze
+fromEntries
+fulfilled
+getAttribute
+getElementById 겟엘리먼트바이아이디
+getElementsByClassName
+grid
+hasOwnProperty
+hoisting 호이스팅
+hook
+hooks
+href
+html 에이치티엠엘
+hydration 하이드레이션
+includes
+indexedDB
+indexOf
+infer
+innerHTML
+innerText
+instanceof
+isArray
+isFinite
+isNaN
+jest 제스트
+jsx 제이에스엑스
+keyof
+label
+lastIndexOf
+layout
+localStorage 로컬스토리지
+margin
+media
+memo
+microtask
+mount
+mounted
+nestjs 네스트제이에스
+never
+nextjs 넥스트제이에스
+nodejs 노드제이에스
+npm 엔피엠
+nuxt
+omit
+onChange
+onClick
+onSubmit
+opacity
+outerHTML
+overflow
+padding
+parse
+parseFloat
+partial
+pending
+pick
+placeholder
+playwright 플레이라이트
+pnpm 피엔피엠
+position
+prettier 프리티어
+preventDefault 프리벤트디폴트
+props 프롭스
+provider
+puppeteer 퍼피티어
+pwa 피더블유에이
+querySelector 쿼리셀렉터
+querySelectorAll 쿼리셀렉터올
+race
+radio
+react 리액트
+reactive
+readonly
+readonlyarray
+recoil
+record
+redux 리덕스
+ref
+reject
+rejected
+relative
+removeChild
+removeEventListener
+render
+replaceAll
+requestAnimationFrame
+resolve
+responsive
+rotate
+router 라우터
+satisfies
+scale
+selector 셀렉터
+sessionStorage 세션스토리지
+setAttribute
+setInterval 셋인터벌
+setTimeout 셋타임아웃
+setup
+shift
+slice
+some
+spa 에스피에이
+span
+splice
+spread
+src
+ssg 에스에스지
+ssr 에스에스알
+state
+sticky
+stopPropagation
+stringify 스트링기파이
+stylesheet 스타일시트
+submit
+suspense
+svelte 스벨트
+svg 에스브이지
+tailwind 테일윈드
+textarea
+textContent
+then
+throttle 스로틀
+transition
+translate
+tsx 티에스엑스
+typeof
+unknown
+unmount
+unshift
+useCallback 유즈콜백 유스콜백
+useContext 유즈컨텍스트
+useEffect 유즈이펙트 유스이펙트
+useLayoutEffect
+useMemo 유즈메모 유스메모
+useMutation
+useNavigate
+useParams
+useQuery
+useReducer 유즈리듀서
+useRef 유즈레프 유스레프
+useRouter
+useState 유즈스테이트 유스스테이트
+useTransition
+vdom
+viewport 뷰포트
+visibility
+vite
+vitest
+vue 뷰제이에스
+watch
+webpack 웹팩
+websocket 웹소켓
+width
+window
+XMLHttpRequest
+yarn
+zIndex
+zustand 주스탠드

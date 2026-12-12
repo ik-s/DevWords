@@ -1,0 +1,167 @@
+add
+addFirst
+addLast
+adjacency_list
+adjacency_matrix
+append 어펜드 어팬드
+appendleft 어펜드레프트
+array
+ArrayList 어레이리스트
+at
+avl 에이브이엘
+back
+begin
+binary_heap
+binary_search
+binary_tree
+bisect 바이섹트
+bisect_left
+bisect_right
+bitmap
+bitset 비트셋
+bloom_filter
+bst 비에스티
+btree 비트리
+bucket
+capacity
+chaining
+child
+circular_buffer
+circular_queue
+clear 클리어
+collision
+contains 컨테인즈
+containsKey 컨테인즈키
+count 카운트
+Counter
+data
+defaultdict 디폴트딕트
+depth
+deque 덱
+dequeue 디큐 데큐
+dict 딕트
+disjoint_set
+distance
+doubly_linked_list
+dsu 디에스유
+edge
+emplace 엠플레이스
+emplace_back 엠플레이스백
+empty 엠프티
+end
+enqueue 인큐 엔큐
+entrySet
+erase 이레이즈
+extend 익스텐드
+fenwick 펜윅
+fifo 피포 에프아이에프오 파이포
+find 파인드
+front 프론트
+get
+getOrDefault
+graph
+hash
+hashmap 해시맵 해쉬맵
+HashSet 해시셋
+hasNext 해즈넥스트
+head
+heap
+heapify 히피파이
+heappop 힙팝
+heappush 힙푸시
+heapreplace
+height
+index
+insert 인서트
+insort
+insort_left
+insort_right
+is_empty
+is_full
+isEmpty 이즈엠프티
+isFull 이즈풀
+items
+iterator 이터레이터
+keys
+keySet
+leaf
+left
+length 렝스 랭스
+lfu 엘에프유
+lifo 리포 라이포
+linked_list
+LinkedList 링크드리스트
+list
+load_factor
+lower_bound 로워바운드
+lru 엘알유
+map
+max_heap
+min_heap
+multimap 멀티맵
+multiset 멀티셋
+namedtuple
+next
+nlargest
+node
+nsmallest
+offer
+OrderedDict
+parent
+peek 피크
+peekFirst
+peekLast
+poll
+pollFirst
+pollLast
+pop
+pop_back 팝백
+pop_front 팝프론트
+popleft 팝레프트
+prefix_sum
+prev
+priority_queue 우선순위큐
+probing
+push 푸시 푸쉬
+push_back 푸시백 푸쉬백
+push_front 푸시프론트
+put
+putIfAbsent
+queue
+radix_tree
+rbtree
+red_black_tree
+remove 리무브
+reserve
+resize
+reverse 리버스
+reversed 리버스드
+right
+ring_buffer
+root
+segment_tree 세그먼트트리
+sentinel
+set
+shrink_to_fit
+size 사이즈
+skiplist 스킵리스트
+sort
+sorted 소티드
+sparse_table 스파스테이블
+stack
+suffix_array
+swap 스왑
+tail
+top
+tree
+TreeMap 트리맵
+trie 트라이
+tuple
+unordered_map 언오더드맵
+unordered_set 언오더드셋
+upper_bound 어퍼바운드
+values
+vector
+vectorize
+visited 비지티드
+weight

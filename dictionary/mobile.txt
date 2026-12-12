@@ -1,0 +1,107 @@
+activity 액티비티
+actor
+AppDelegate
+appkit 앱킷
+arc 에이알씨
+associatedtype
+autolayout 오토레이아웃
+Binding
+bloc
+BuildContext
+bundle
+cocoa
+Codable 코더블
+collectAsState
+combine
+Composable 컴포저블
+coredata 코어데이터
+coroutineScope
+dagger 대거
+Decodable
+defer
+deinit
+DispatchQueue 디스패치큐
+Encodable
+EnvironmentObject
+expo
+fileprivate
+findViewById
+flutter 플러터
+foundation
+Future
+FutureBuilder
+guard
+hilt 힐트
+inout
+intent 인텐트
+jetpack 젯팩
+JSONDecoder
+JSONEncoder
+LaunchedEffect
+lifecycle 라이프사이클
+LiveData 라이브데이터
+MainActor 메인액터
+manifest 매니페스트
+MaterialApp
+Modifier
+mutableStateOf
+mutating
+NavigationLink
+NavigationStack
+Navigator
+ObservableObject
+okhttp
+onAppear
+onCreate 온크리에이트
+onDestroy
+onDisappear
+onPause
+onResume
+onStart
+onStop
+opaque
+Published
+reactnative 리액트네이티브
+RecyclerView 리사이클러뷰
+remember
+Result
+retain
+retrofit 레트로핏
+riverpod 리버팟
+room
+Scaffold 스캐폴드
+SceneDelegate
+setState 셋스테이트
+SharedFlow
+StateFlow 스테이트플로우
+StatefulWidget
+StatelessWidget
+StateObject 스테이트오브젝트
+storyboard 스토리보드
+StreamBuilder
+strong
+swiftui 스위프트유아이
+task
+TextField
+UIApplication
+UIButton
+UICollectionView
+uikit 유아이킷
+UILabel
+UINavigationController
+UITableView
+UIView
+UIViewController 유아이뷰컨트롤러
+unowned
+unwrap
+URLRequest
+URLSession
+viewDidAppear
+viewDidLoad 뷰디드로드
+ViewHolder 뷰홀더
+ViewModel 뷰모델
+viewModelScope
+viewWillAppear
+weak
+widget 위젯
+ZStack 지스택

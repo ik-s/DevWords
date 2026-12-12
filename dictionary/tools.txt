@@ -1,0 +1,179 @@
+agile 애자일
+alert
+alias
+ansible 앤서블
+apt
+architecture
+ascii 아스키
+autoscaling
+awk
+aws 에이더블유에스
+azure 애저
+backlog 백로그
+bash 배시
+bdd 비디디
+benchmark 벤치마크
+blame
+brew 브루
+build
+cat
+cd
+checkout 체크아웃
+cherry_pick
+ci
+cicd 씨아이씨디
+clean
+cli 씨엘아이 시엘아이
+clone 클론
+cloud
+cluster
+command
+compose 컴포즈
+compute
+config
+conflict
+container
+coverage 커버리지
+cron 크론
+crontab 크론탭
+csv 씨에스브이 시에스브이
+curl
+daemon 데몬
+dashboard
+datadog 데이터독
+ddd 디디디
+debug
+debugging 디버깅
+decoding
+deploy
+deployment
+deserialize
+design
+devops 데브옵스
+diff
+docker 도커
+dockerfile 도커파일
+documentation
+downstream
+ec2 이씨투 이씨이
+echo
+eclipse 이클립스
+ecr
+eks
+elastic
+emacs 이맥스
+encoding
+env
+environment
+error
+escape
+executable
+framework
+gcp 지씨피
+git
+github 깃허브 깃헙
+gitignore
+gitlab 깃랩
+grafana 그라파나
+grep 그렙
+gui 지유아이
+helm
+homebrew 홈브루
+ide 아이디이
+image
+ingress 인그레스
+install
+integration
+intellij 인텔리제이
+issue
+jenkins 젠킨스
+json 제이슨 제이손
+k8s 케이에잇에스 케이에이츠
+kanban 칸반
+kubectl 큐브시티엘
+kubernetes 쿠버네티스 쿠버
+less
+library
+loadbalancer 로드밸런서
+markdown 마크다운
+master
+metric
+mkdir 엠케이디아이알
+monitoring
+neovim 네오빔
+observability
+optimization
+origin
+pattern
+pod
+production
+profiler
+prometheus 프로메테우스
+pull
+pull_request
+pwd
+rds 알디에스
+readme 리드미
+rebase 리베이스
+refactor
+refactoring 리팩토링
+reflog
+regex 레직스
+regexp
+region
+registry
+regression
+remote
+requirement
+reset
+revert 리버트
+review
+rmdir
+rsync 알싱크
+runtime
+s3 에스쓰리 에스삼
+scp
+script
+scrum 스크럼
+sed
+serialize
+serverless 서버리스
+shell
+show
+source
+specification
+sprint
+squash
+staging
+stash 스태시
+storage
+sudo
+tag
+tar
+tdd 티디디
+terminal
+terraform 테라폼
+test
+testing
+toml 톰엘
+touch
+trace
+tracing
+uml 유엠엘
+unicode 유니코드
+unit
+unzip
+upstream
+utf8 유티에프팔
+version
+vim
+volume
+vpc 브이피씨
+vscode 브이에스코드 브스코드
+wget
+xcode 엑스코드
+xml 엑스엠엘
+yaml 야믈
+yum
+zone
+zsh

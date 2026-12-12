@@ -1,0 +1,157 @@
+acquire
+address
+alignment
+allocation
+alu 에이엘유
+amd64 에이엠디육십사
+android 안드로이드
+apu
+arm
+atomic
+bandwidth
+big_endian
+bios 바이오스
+bit
+blocking
+boot
+bootloader 부트로더
+branch 브랜치
+branch_prediction
+buffer
+bus
+byte
+cache
+cas
+chmod
+chown
+cisc
+clock
+coherence
+compare_exchange
+concurrency
+condition_variable
+context
+context_switch
+cpu 씨피유 시피유
+critical_section
+deadlock 데드락 데드록
+deallocation
+debian 데비안
+decode
+descriptor
+detach
+directory
+dram 디램
+dup
+dup2
+endian
+epoll
+exception
+execute
+fcfs 에프씨에프에스
+fedora
+filesystem
+fork
+forwarding
+fpu
+fragmentation
+gpu 지피유
+hardlink
+hazard
+hdd 에이치디디
+hexadecimal
+hit
+inode 아이노드
+instruction
+interrupt 인터럽트
+ioctl
+ios 아이오에스
+ipc 아이피씨
+isa
+journaling
+kernel 커널
+kill
+latency
+linux 리눅스
+little_endian
+livelock 라이브락
+locality
+lock
+macos 맥오에스
+memory
+miss
+mlfq
+mmap
+mmu 엠엠유
+munmap
+mutex 뮤텍스
+nibble
+nonblocking
+notify
+notifyAll
+nvme 엔브이엠이
+opcode 옵코드
+page
+page_fault
+paging
+parallelism
+pcb 피씨비
+permission
+pid 피아이디
+pipe
+pipeline 파이프라인
+posix 포직스
+ppid
+preemption
+priority
+process
+pthread
+pthread_create
+pthread_join
+quantum
+race_condition
+ram
+register
+release
+risc
+rom
+round_robin 라운드로빈
+scheduler 스케줄러
+scheduling
+segmentation
+select 셀렉트
+semaphore 세마포어
+shared_memory
+signal
+simd 에스아이엠디
+sjf 에스제이에프
+spawn
+spinlock 스핀락
+sram 에스램
+srtf
+ssd 에스에스디
+starvation 스타베이션
+stderr 에스티디에러 스탠다드에러
+stdin 에스티디인 스탠다드인
+stdout 에스티디아웃 스탠다드아웃
+swapfile
+symlink 심링크
+synchronization
+syscall 시스콜
+thrashing
+thread
+throughput
+tlb 티엘비
+tpu 티피유
+trap
+ubuntu 우분투
+uefi 유이이에프아이
+underflow
+unix 유닉스
+unlock
+wait
+waitpid
+windows
+word
+writeback
+x86 엑스팔육

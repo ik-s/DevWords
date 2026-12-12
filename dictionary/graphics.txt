@@ -1,0 +1,59 @@
+Awake
+camera
+Collider 콜라이더
+deltaTime 델타타임
+Destroy
+directx 다이렉트엑스
+FixedUpdate 픽스드업데이트
+fps 에프피에스
+framebuffer 프레임버퍼
+gameObject 게임오브젝트
+GetComponent 겟컴포넌트
+glsl
+godot
+hlsl
+Instantiate 인스턴시에이트
+interpolation
+LateUpdate
+lerp
+lighting
+material
+mesh
+metal
+MonoBehaviour 모노비헤이비어
+normal
+OnCollisionEnter
+OnDisable
+OnEnable
+OnTriggerEnter
+opengl 오픈지엘
+orthographic
+perspective
+Physics
+pixel
+polygon
+prefab 프리팹
+projection
+quaternion 쿼터니언
+rasterization 래스터화
+Raycast 레이캐스트
+raytracing 레이트레이싱
+renderer 렌더러
+rendering
+Rigidbody 리지드바디
+rotation
+shader 셰이더 쉐이더
+shadow
+slerp
+sprite 스프라이트
+Start
+StartCoroutine
+tangent
+texture 텍스처 텍스쳐
+triangle
+unity 유니티
+unreal 언리얼
+Vector2 벡터투
+Vector3 벡터쓰리
+vulkan 벌칸
+webgl 웹지엘
