@@ -5,3 +5,7 @@ __pycache__/
 *.app/
 .permission-status
 /terms.txt
+bin/
+obj/
+.vs/
+*.user

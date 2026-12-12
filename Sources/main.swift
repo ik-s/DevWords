@@ -1,11 +1,36 @@
 import ApplicationServices
 import Cocoa
 
+let files = FileManager.default
+let folder = files.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
+  .appendingPathComponent("DevWords", isDirectory: true)
+let dictionary = folder.appendingPathComponent("terms.txt")
+let bundled = Bundle.main.url(forResource: "terms", withExtension: "txt")!
+if CommandLine.arguments.contains("--self-test") {
+  let sample = DictionaryEngine(try String(contentsOf: bundled, encoding: .utf8))
+  guard sample.match("피포는 ")?.1 == "fifo는 ", sample.match("랴래 ")?.1 == "fifo " else { exit(1) }
+  print("DevWords 사전 확인 완료")
+  exit(0)
+}
 let app = NSApplication.shared
+if NSRunningApplication.runningApplications(withBundleIdentifier: "local.notion.devwords").contains(
+  where: { $0.processIdentifier != ProcessInfo.processInfo.processIdentifier })
+{
+  exit(0)
+}
 app.setActivationPolicy(.accessory)
 let bar = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
-let dictionary = Bundle.main.bundleURL.deletingLastPathComponent().appendingPathComponent(
-  "terms.txt")
+do {
+  try files.createDirectory(at: folder, withIntermediateDirectories: true)
+  if !files.fileExists(atPath: dictionary.path) {
+    let legacy = files.homeDirectoryForCurrentUser.appendingPathComponent(
+      "Applications/DevWords/terms.txt")
+    try files.copyItem(at: files.fileExists(atPath: legacy.path) ? legacy : bundled, to: dictionary)
+  }
+} catch {
+  NSAlert(error: error).runModal()
+  exit(1)
+}
 var engine = DictionaryEngine("")
 var enabled = true
 var monitor: Any?
@@ -132,6 +157,20 @@ class Actions: NSObject {
     engine = DictionaryEngine(contents)
     info.title = "노션 전용 · 영어 \(engine.english.count)개 · 별칭 \(engine.aliases.count)개"
   }
+  @objc func restore() {
+    let prompt = NSAlert()
+    prompt.messageText = "개인 사전을 백업하고 이 버전의 기본 사전으로 바꿀까요?"
+    prompt.informativeText = folder.path
+    prompt.addButton(withTitle: "복원")
+    prompt.addButton(withTitle: "취소")
+    guard prompt.runModal() == .alertFirstButtonReturn else { return }
+    do {
+      try files.copyItem(
+        at: dictionary, to: folder.appendingPathComponent("terms-\(UUID().uuidString).bak"))
+      try Data(contentsOf: bundled).write(to: dictionary, options: .atomic)
+      reload()
+    } catch { NSAlert(error: error).runModal() }
+  }
   @objc func permission() {
     _ = AXIsProcessTrustedWithOptions(["AXTrustedCheckOptionPrompt": true] as CFDictionary)
     refresh()
@@ -150,6 +189,7 @@ func add(_ name: String, _ fn: Selector) {
 add("일시 정지", #selector(Actions.pause(_:)))
 add("용어 사전 편집", #selector(Actions.edit))
 add("사전 다시 읽기", #selector(Actions.reload))
+add("기본 사전 복원", #selector(Actions.restore))
 add("손쉬운 사용 권한 확인", #selector(Actions.permission))
 add("종료", #selector(Actions.quit))
 bar.menu = menu

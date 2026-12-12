@@ -16,10 +16,24 @@ jobs:
       - name: 사전 형식과 변환 예문 검사
         run: ./scripts/check.sh
       - name: macOS 앱 빌드 및 서명 확인
-        run: ./scripts/build.sh
+        run: ./scripts/dmg.sh
       - name: README 통계 변경 안내
         run: |
           python3 scripts/dictionary.py --readme
           if ! git diff --quiet -- README.md; then
             echo "::notice::병합 전에 python3 scripts/dictionary.py --readme 로 통계를 갱신해 주세요."
           fi
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Windows 사전 검사 및 EXE 빌드
+        run: ./scripts/windows-check.ps1
+      - name: Windows 사용자 설치 및 트레이 실행 확인
+        run: ./Tests/Windows/InstallSmoke.ps1

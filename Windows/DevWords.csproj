@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <Version>0.2.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Prefer32Bit>false</Prefer32Bit>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms"/>
+    <Reference Include="System.Drawing"/>
+    <Reference Include="UIAutomationClient"/>
+    <Reference Include="UIAutomationTypes"/>
+    <Reference Include="WindowsBase"/>
+    <Reference Include="Microsoft.CSharp"/>
+    <EmbeddedResource Include="../.build/terms.txt" LogicalName="terms.txt"/>
+    <EmbeddedResource Include="../LICENSE" LogicalName="LICENSE"/>
+  </ItemGroup>
+</Project>

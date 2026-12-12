@@ -16,5 +16,4 @@ if [ -e "$dest/DevWords.app" ] || [ -e "$dest/terms.txt" ]; then
   if [ -e "$dest/DevWords.app" ]; then mv "$dest/DevWords.app" "$backup/"; fi
 fi
 ditto .build/DevWords.app "$dest/DevWords.app"
-cp .build/terms.txt "$dest/"
 open "$dest/DevWords.app"
