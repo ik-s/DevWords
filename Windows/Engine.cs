@@ -57,8 +57,9 @@ namespace DevWords
             if (string.IsNullOrEmpty(prefix) || prefix.Length < 3) return false;
             var suffix = prefix.Substring(prefix.Length - 2);
             if (" .\u00a0".IndexOf(suffix[0]) < 0 || " \u00a0".IndexOf(suffix[1]) < 0) return false;
-            if (!Match(prefix.Substring(0, prefix.Length - 2) + " ", out string source, out after)) return false;
-            before = source.Substring(0, source.Length - 1) + suffix;
+            if (!Match(prefix.Substring(0, prefix.Length - 1), out string source, out string replacement)) return false;
+            before = source + suffix[1];
+            after = replacement.Substring(0, replacement.Length - 1);
             return true;
         }
 
