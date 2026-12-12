@@ -56,19 +56,19 @@ cd DevWords
 | [알고리즘 · 이산수학](dictionary/algorithms.txt) | 120 | 50 |
 | [프로그래밍 언어 · 컴파일러 · 객체지향](dictionary/languages.txt) | 241 | 109 |
 | [C · C++ · STL](dictionary/c_cpp.txt) | 126 | 33 |
-| [Python · 표준 라이브러리 · Django · FastAPI](dictionary/python.txt) | 184 | 31 |
+| [Python · 표준 라이브러리 · Django · FastAPI](dictionary/python.txt) | 184 | 32 |
 | [Java · Kotlin · Spring](dictionary/jvm.txt) | 134 | 42 |
 | [Rust · Go · C# / .NET](dictionary/native.txt) | 65 | 21 |
 | [HTML · CSS · JavaScript · TypeScript · React · Vue](dictionary/web.txt) | 220 | 79 |
 | [Swift · iOS · Android · Flutter](dictionary/mobile.txt) | 107 | 35 |
-| [운영체제 · 컴퓨터 구조 · 동시성](dictionary/systems.txt) | 157 | 55 |
+| [운영체제 · 컴퓨터 구조 · 동시성](dictionary/systems.txt) | 689 | 109 |
 | [네트워크 · HTTP · 분산 시스템](dictionary/network.txt) | 143 | 68 |
 | [SQL · 데이터베이스 · 데이터 엔지니어링](dictionary/database.txt) | 137 | 53 |
 | [정보보안 · 인증 · 암호학](dictionary/security.txt) | 61 | 24 |
 | [머신러닝 · 딥러닝 · NLP · 데이터 분석](dictionary/ml.txt) | 177 | 80 |
 | [그래픽스 · 게임 개발 · Unity](dictionary/graphics.txt) | 59 | 29 |
 | [Git · 셸 · 클라우드 · 개발 도구 · 테스트](dictionary/tools.txt) | 179 | 81 |
-| **총 16개 분야** | **2,277** | **868** |
+| **총 16개 분야** | **2,809** | **923** |
 <!-- /stats -->
 
 각 분야 이름을 누르면 실제 단어 목록을 볼 수 있습니다. 분야는 **사전 수록 범위**입니다. DevWords가 소스 코드의 언어나 문맥을 분석해 함수를 구별하지는 않습니다.

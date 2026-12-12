@@ -55,7 +55,7 @@ elif 엘리프
 endswith
 enumerate 이뉴머레이트
 eval
-exec
+exec 엑섹
 exp
 fastapi 패스트에이피아이
 FileNotFoundError
