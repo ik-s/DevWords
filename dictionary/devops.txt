@@ -1,0 +1,193 @@
+actions 액션스 액션즈
+affinity 어피니티
+alertmanager 얼럿매니저
+ansible 앤서블 엔서블 앤시블 안시블
+apiVersion 에이피아이버전
+argocd 아르고씨디 아르고시디
+artifact 아티팩트
+artifacts 아티팩츠
+autoscale 오토스케일
+autoscaling 오토스케일링
+azure 애저
+become 비컴
+blue_green 블루그린
+buildspec 빌드스펙
+caddy 캐디
+canary 카나리 카나리아
+cd 씨디
+certbot 서트봇
+chart 차트
+ci 씨아이 시아이
+cicd 씨아이씨디 시아이시디 씨아이시디
+CircleCI 서클씨아이
+cloud 클라우드
+cluster 클러스터
+ClusterIP 클러스터아이피
+ClusterRole 클러스터롤
+ClusterRoleBinding 클러스터롤바인딩
+cni 씨엔아이
+ConfigMap 컨피그맵
+containerPort 컨테이너포트
+containers 컨테이너스
+control_plane 컨트롤플레인
+cordon 코든
+coredns 코어디엔에스
+crd 씨알디
+create_before_destroy
+cri 씨알아이
+CronJob 크론잡
+csi 씨에스아이
+DaemonSet 데몬셋
+datadog 데이터독 데이터도그
+delivery 딜리버리
+deploy 디플로이
+deployment 디플로이먼트
+devops 데브옵스 데브옵즈 뎁옵스
+downtime 다운타임
+drift 드리프트
+egress 이그레스
+elk 이엘케이
+EndpointSlice 엔드포인트슬라이스
+envoy 엔보이
+etcd 이티씨디 엣시디
+ExternalName 익스터널네임
+fluentbit 플루언트비트
+fluentd 플루언트디
+fluxcd 플럭스씨디
+gcp 지씨피
+gitops 깃옵스
+grafana 그라파나
+handlers 핸들러즈
+haproxy 에이치에이프록시
+helm 헬름
+HorizontalPodAutoscaler 호리존탈파드오토스케일러
+hpa 에이치피에이
+iac 아이에이씨 아이에이시
+ignore_changes 이그노어체인지스
+imagePullPolicy 이미지풀폴리시
+ingress 인그레스
+IngressClass 인그레스클래스
+initContainers 이닛컨테이너스
+inventory 인벤토리
+istio 이스티오
+jaeger 예거
+jenkins 젠킨스
+jenkinsfile 젠킨스파일
+Job
+jobs
+journalctl 저널씨티엘 저널컨트롤
+k3s 케이쓰리에스
+k8s 케이에잇에스 케이에이츠 케이팔에스
+kibana 키바나
+kind
+kubeadm 큐브어드민 쿠베어드민
+kubeconfig 큐브컨피그 쿠베컨피그
+kubectl 큐브시티엘 쿠버씨티엘 큐브씨티엘 큐브컨트롤 쿠베컨트롤 쿠브씨티엘 쿠브컨트롤
+kubelet 큐블릿 쿠블릿 쿠버렛
+kubernetes 쿠버네티스 쿠버 쿠버네티즈
+kustomize 커스터마이즈
+lint 린트
+livenessProbe 라이브니스프로브
+loadbalancer 로드밸런서 로드발란서
+logstash 로그스태시
+loki 로키
+matchLabels 매치레이블스
+maxSurge 맥스서지
+maxUnavailable
+metrics 메트릭스
+minikube 미니큐브 미니쿠베
+monitoring 모니터링
+mountPath 마운트패스
+mtbf 엠티비에프
+mttr 엠티티알
+needs
+NetworkPolicy 네트워크폴리시
+nodeAffinity 노드어피니티
+NodePort 노드포트
+nodeSelector 노드셀렉터
+observability 옵저버빌리티 옵저버빌러티
+opentelemetry 오픈텔레메트리
+opentofu 오픈토푸
+otel 오텔
+otlp 오티엘피
+packer 패커
+pdb 피디비
+permissions
+PersistentVolume 퍼시스턴트볼륨
+PersistentVolumeClaim 퍼시스턴트볼륨클레임
+pipeline 파이프라인
+plan 플랜
+playbook 플레이북
+pod 파드 포드
+prevent_destroy 프리벤트디스트로이
+production 프로덕션
+prometheus 프로메테우스 프로메테우쓰
+provision 프로비전
+provisioner 프로비저너
+pulumi 풀루미
+pv 피브이
+pvc 피브이씨 피브이시
+readinessProbe 레디니스프로브
+Recreate 리크리에이트
+refresh 리프레시
+ReplicaSet 레플리카셋
+required_providers
+required_version
+resource 리소스
+resources
+RoleBinding 롤바인딩
+roles 롤즈
+rolling 롤링
+RollingUpdate 롤링업데이트
+rollout 롤아웃
+runAsNonRoot
+runner 러너
+schedule 스케줄
+schedules
+securityContext 시큐리티컨텍스트
+sensitive 센서티브
+serverless 서버리스
+ServiceAccount 서비스어카운트
+sidecar 사이드카
+sla 에스엘에이
+sli 에스엘아이
+slo 에스엘오
+sonarqube 소나큐브
+spec 스펙
+specifier
+sre 에스알이
+stage 스테이지
+staging 스테이징
+startupProbe 스타트업프로브
+StatefulSet 스테이트풀셋
+steps
+StorageClass 스토리지클래스
+systemctl 시스템씨티엘 시스템컨트롤
+systemd 시스템디
+taint 테인트
+targetPort 타겟포트
+tasks 태스크스
+tempo
+terraform 테라폼 테라포름
+terraform_data
+terraform_remote_state
+terragrunt 테라그런트
+tfplan 티에프플랜
+tfstate 티에프스테이트
+tfvars 티에프바스
+toleration 톨러레이션
+topologySpreadConstraints
+traefik
+uncordon 언코든
+uninstall 언인스톨
+uptime 업타임
+uses
+vagrant 베이그런트
+vault 볼트
+volumeMounts 볼륨마운트
+vpa 브이피에이
+worker 워커
+workflow 워크플로 워크플로우
+workflow_dispatch 워크플로디스패치 워크플로우디스패치
+zipkin 집킨
+zone

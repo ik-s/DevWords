@@ -24,7 +24,7 @@ connectivity
 convex_hull 컨벡스헐
 countingSort
 cross
-cycle
+cycle 사이클
 dag 디에이지
 determinant
 dfs 디에프에스 디에프에쓰
@@ -64,10 +64,10 @@ lis 엘아이에스
 logn
 magnitude
 matching
-matrix
+matrix 매트릭스
 max_flow
 memoization 메모이제이션
-merge
+merge 머지
 mergesort 머지소트
 min_cut
 mod

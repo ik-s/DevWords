@@ -28,6 +28,8 @@
 | 한글 두벌식으로 입력 | 스페이스 두 번 후 결과 |
 |---|---|
 | `피포는` | `fifo는` |
+| `리드` · `라이트` | `read` · `write` |
+| `리드는` · `라이트를` | `read는` · `write를` |
 | `랴래` | `fifo` |
 | `노ㅡㅎㄷㅅ` | `shmget` |
 | `디에프에스로` | `dfs로` |
@@ -35,6 +37,20 @@
 | `에이피아이를` | `api를` |
 
 한글 입력 상태는 유지됩니다. 사전에 없는 `스택` 같은 단어에는 편집기의 원래 공백 동작이 적용됩니다. 두 번 띄어쓰기가 마침표로 바뀌는 맥 설정도 그대로 둘 수 있습니다. 노션 전용 모드에서는 `인큐(`를 입력하면 `enqueue(`가 됩니다. Karabiner나 추가 입력기는 필요하지 않습니다.
+
+### 함수명과 약어도 한글로
+
+직접 등록한 발음은 축약어와 여러 단어로 된 함수명에도 적용됩니다. **붙여서** 입력하고 스페이스를 두 번 누르세요. 결과에는 표제어에 등록한 대소문자와 밑줄을 그대로 씁니다.
+
+| 공부 중인 내용 | 입력 → 결과 |
+|---|---|
+| 파일 입출력 | `오픈` → `open` · `클로즈` → `close` · `에프라이트` → `fwrite` |
+| [Rust](dictionary/rust.txt) | `보로우체커` → `borrow_checker` · `언랩오어엘스` → `unwrap_or_else` · `라이트올` → `write_all` |
+| [Docker](dictionary/docker.txt) | `도커파일` → `dockerfile` · `컴포즈` → `compose` · `엔트리포인트` → `ENTRYPOINT` |
+| [AWS](dictionary/aws.txt) | `이씨투` → `ec2` · `에스쓰리` → `s3` · `클라우드워치` → `CloudWatch` |
+| [DevOps](dictionary/devops.txt) | `쿠버네티스` → `kubernetes` · `테라폼` → `terraform` · `씨아이씨디` → `cicd` |
+
+한 발음에는 한 결과만 연결합니다. `라이트`는 쓰기 함수 `write`로 정했습니다. `right`가 필요하면 한글 상태에서 영문 키 위치대로 치세요. `리드라인`은 기존 `readline`으로, `리드언더바라인`은 Rust의 `read_line`으로 구분합니다. 사전에 없는 발음을 추측하지 않으므로 원하는 발음이 빠졌다면 별칭을 추가해 주세요.
 
 ### 어디에서 사용할 수 있나요?
 
@@ -72,28 +88,34 @@ Windows에서는 자동 검사로 EXE 빌드·설치·트레이 실행을 검증
 
 ## 분야별 사전
 
+이 표와 예시는 `main`의 최신 사전을 기준으로 합니다. **v0.3.0 설치 파일**에는 이전 사전이 들어 있습니다. 다음 릴리스 전에 새 단어를 쓰려면 [최신 사전만 적용하기](#최신-사전만-적용하기)를 참고하세요.
+
 표제어는 실제로 출력할 영어 철자이고 별칭은 등록한 한글 발음입니다. 예를 들어 `fifo 피포 에프아이에프오 파이포`는 표제어 1개와 별칭 3개입니다. 두벌식으로 잘못 친 `랴래`는 계산으로 복원하므로 별칭 수에 포함하지 않습니다. 여러 분야에서 겹치는 용어는 한 곳에만 둡니다.
 
 <!-- stats -->
 | 분야 | 영어 표제어 | 한글 별칭 |
 |---|---:|---:|
-| [자료구조 · 컨테이너 API](dictionary/structures.txt) | 167 | 78 |
-| [알고리즘 · 이산수학](dictionary/algorithms.txt) | 120 | 50 |
-| [프로그래밍 언어 · 컴파일러 · 객체지향](dictionary/languages.txt) | 241 | 109 |
-| [C · C++ · STL](dictionary/c_cpp.txt) | 126 | 33 |
-| [Python · 표준 라이브러리 · Django · FastAPI](dictionary/python.txt) | 184 | 32 |
-| [Java · Kotlin · Spring](dictionary/jvm.txt) | 134 | 42 |
-| [Rust · Go · C# / .NET](dictionary/native.txt) | 65 | 21 |
-| [HTML · CSS · JavaScript · TypeScript · React · Vue](dictionary/web.txt) | 220 | 79 |
-| [Swift · iOS · Android · Flutter](dictionary/mobile.txt) | 107 | 35 |
-| [운영체제 · 컴퓨터 구조 · 동시성](dictionary/systems.txt) | 689 | 109 |
-| [네트워크 · HTTP · 분산 시스템](dictionary/network.txt) | 143 | 68 |
-| [SQL · 데이터베이스 · 데이터 엔지니어링](dictionary/database.txt) | 137 | 53 |
-| [정보보안 · 인증 · 암호학](dictionary/security.txt) | 61 | 24 |
-| [머신러닝 · 딥러닝 · NLP · 데이터 분석](dictionary/ml.txt) | 177 | 80 |
+| [자료구조 · 컨테이너 API](dictionary/structures.txt) | 166 | 93 |
+| [알고리즘 · 이산수학](dictionary/algorithms.txt) | 120 | 53 |
+| [프로그래밍 언어 · 컴파일러 · 객체지향](dictionary/languages.txt) | 238 | 133 |
+| [C · C++ · STL](dictionary/c_cpp.txt) | 125 | 84 |
+| [Python · 표준 라이브러리 · Django · FastAPI](dictionary/python.txt) | 215 | 108 |
+| [Java · Kotlin · Spring](dictionary/jvm.txt) | 134 | 49 |
+| [Rust · Cargo · 표준 라이브러리 · Tokio](dictionary/rust.txt) | 325 | 346 |
+| [Go · C# / .NET](dictionary/native.txt) | 23 | 7 |
+| [HTML · CSS · JavaScript · TypeScript · React · Vue](dictionary/web.txt) | 219 | 110 |
+| [Swift · iOS · Android · Flutter](dictionary/mobile.txt) | 105 | 38 |
+| [운영체제 · 컴퓨터 구조 · 동시성](dictionary/systems.txt) | 691 | 198 |
+| [네트워크 · HTTP · 분산 시스템](dictionary/network.txt) | 146 | 91 |
+| [SQL · 데이터베이스 · 데이터 엔지니어링](dictionary/database.txt) | 136 | 62 |
+| [정보보안 · 인증 · 암호학](dictionary/security.txt) | 60 | 28 |
+| [머신러닝 · 딥러닝 · NLP · 데이터 분석](dictionary/ml.txt) | 176 | 88 |
 | [그래픽스 · 게임 개발 · Unity](dictionary/graphics.txt) | 59 | 29 |
-| [Git · 셸 · 클라우드 · 개발 도구 · 테스트](dictionary/tools.txt) | 179 | 81 |
-| **총 16개 분야** | **2,809** | **923** |
+| [Docker · Compose · 컨테이너](dictionary/docker.txt) | 109 | 104 |
+| [AWS · 클라우드 서비스 · 인프라 리소스](dictionary/aws.txt) | 228 | 196 |
+| [DevOps · Kubernetes · Terraform · CI/CD · 관측성](dictionary/devops.txt) | 193 | 211 |
+| [Git · 셸 · 개발 도구 · 테스트](dictionary/tools.txt) | 134 | 83 |
+| **총 20개 분야** | **3,602** | **2,111** |
 <!-- /stats -->
 
 시스템 소프트웨어 강의를 듣고 있다면 [운영체제·Linux 사전](dictionary/systems.txt)에서 System V IPC(`shmget`, `shmat`, `semop`, `msgsnd`), POSIX 스레드와 동기화, 프로세스·시그널, 파일·소켓, 메모리 매핑, 셸 도구를 찾아보세요. Linux는 수록된 학습 분야입니다. 앱은 macOS와 Windows에서 실행됩니다.
@@ -109,6 +131,20 @@ Windows에서는 자동 검사로 EXE 빌드·설치·트레이 실행을 검증
 - **내 컴퓨터에서만 쓰려면** 메뉴 막대나 트레이의 **용어 사전 편집**에서 `terms.txt`를 고치고 저장한 뒤 **사전 다시 읽기**를 선택하세요. 예를 들어 `getUserName 겟유저네임`을 한 줄 추가하면 됩니다. 특정 발음만 빼려면 해당 별칭만 지우세요.
 
 사전은 검토를 거친 PR로 갱신됩니다. 개인 사전이나 입력 내용은 자동으로 공유되지 않습니다.
+
+### 최신 사전만 적용하기
+
+1. 메뉴의 **용어 사전 편집**으로 현재 `terms.txt`를 열고 별도 복사본을 보관하세요.
+2. 한두 단어만 필요하면 위 표의 분야 링크에서 원하는 줄을 복사하세요. 같은 영어 표제어가 이미 있다면 그 줄에 새 발음만 추가하세요.
+3. 전체 사전이 필요하면 [main 소스 ZIP](https://github.com/ik-s/DevWords/archive/refs/heads/main.zip)을 풀고 저장소 루트에서 Python 3로 아래 명령을 실행하세요. 생성한 `terms-latest.txt`의 내용을 현재 사전에 복사하고, 개인적으로 추가한 발음은 백업에서 옮겨 주세요.
+4. UTF-8 일반 텍스트로 저장하고 **사전 다시 읽기**를 누르세요. 메뉴에서 표제어와 별칭 수를 확인할 수 있습니다.
+
+```sh
+# macOS
+python3 scripts/dictionary.py --output terms-latest.txt
+# Windows
+python scripts/dictionary.py --output terms-latest.txt
+```
 
 ## 업데이트와 삭제
 

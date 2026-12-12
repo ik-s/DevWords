@@ -1,6 +1,6 @@
 abstract 앱스트랙트
 abstraction
-access
+access 액세스 엑세스
 adapter
 analysis
 anonymous
@@ -8,16 +8,16 @@ argument
 assembler
 assembly 어셈블리
 ast 에이에스티
-async 어싱크 에이싱크
+async 어싱크 에이싱크 애싱크
 attribute
-await 어웨이트
+await 어웨이트 어웨잇
 balance
 base
 block
 bool
 boolean 불리언
 break 브레이크
-builder
+builder 빌더
 bytecode 바이트코드
 callback 콜백
 case
@@ -37,7 +37,7 @@ comment
 compiled
 compiler 컴파일러
 composite
-condition
+condition 컨디션
 const 콘스트
 constant
 constructor 컨스트럭터
@@ -51,19 +51,19 @@ decorator 데코레이터
 default
 define
 delegate 델리게이트
-delete
+delete 딜리트
 dependency
 destructor 디스트럭터
 development
 double
-driver
+driver 드라이버
 dry
 dto 디티오
 element
 elixir 엘릭서
 else 엘스
 encapsulation
-entry
+entry 엔트리
 enum 이넘 이늄
 erlang 얼랭
 example
@@ -92,17 +92,17 @@ generic 제네릭
 getter 게터
 global
 golang 고랭
-handler
+handler 핸들러
 haskell 하스켈
-host
+host 호스트
 immutable 이뮤터블
 implementation
 implements 임플리먼츠
 import 임포트
 include 인클루드
 inheritance 인헤리턴스
-init
-initialize
+init 이닛 이니트
+initialize 이니셜라이즈
 initiate
 injection
 instance 인스턴스
@@ -110,7 +110,7 @@ int 인트
 interface
 interpreter 인터프리터
 inversion
-io
+io 아이오
 java 자바
 javascript 자바스크립트
 jit 제이아이티
@@ -118,13 +118,12 @@ julia 줄리아
 key
 keyword
 kotlin 코틀린
-lambda 람다
 level
 lexer 렉서
 line
-link
+link 링크
 linker 링커
-listener
+listener 리스너
 literal
 llvm 엘엘브이엠
 local
@@ -136,24 +135,23 @@ machine
 management
 matlab 매트랩
 member
-metadata
+metadata 메타데이터
 method
 module
 monitor
-mutable
+mutable 뮤터블
 mvc 엠브이씨 엠브이시
 mvvm 엠브이브이엠
 name
 namespace 네임스페이스
 nested
-network
 networking
 new
 None
 null
 nullptr 널포인터
 number
-object
+object 오브젝트
 objectivec 오브젝티브씨
 observer
 ocaml 오캐멀
@@ -170,7 +168,7 @@ parameter
 parser 파서
 perl
 php 피에이치피
-platform
+platform 플랫폼
 polymorphism 폴리모피즘
 precedence
 private 프라이빗
@@ -181,18 +179,17 @@ property
 protected 프로텍티드
 protocol
 prototype 프로토타입
-proxy
+proxy 프록시
 public 퍼블릭
 python 파이썬 파이선
 reader
-reference
+reference 레퍼런스
 require 리콰이어
 return 리턴
 ruby 루비
-rust 러스트
 scala 스칼라
 scope
-search
+search 서치
 self
 semantic
 sequence
@@ -220,7 +217,7 @@ timer
 tokenizer 토크나이저
 true
 try
-type
+type 타입
 typealias 타입앨리어스
 typescript 타입스크립트
 undefined 언디파인드
@@ -228,7 +225,7 @@ unsigned 언사인드
 user
 using
 value
-variable
+variable 베리어블
 visitor
 void 보이드
 volatile 볼러타일

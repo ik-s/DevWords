@@ -122,6 +122,10 @@ Test-Path (Join-Path ([Environment]::GetFolderPath('Programs')) 'DevWords.lnk')
 - macOS에서 Xcode 또는 Command Line Tools, Python 3가 필요합니다. `./scripts/install.sh`는 검사·빌드 후 사용자 폴더에 설치합니다. 실행 중인 앱이 있으면 중단하며 기존 설치를 백업합니다.
 - Windows에서 Python 3와 .NET SDK 8이 필요합니다. `./scripts/windows-check.ps1` 실행 후 `.build\DevWords-Setup.exe`를 실행합니다. 로컬 정책상 스크립트가 차단되면 정책을 약화하지 말고 스크립트의 개별 빌드 명령을 검토 후 사용하세요.
 
+## 최신 사전만 요청받은 경우
+
+v0.3.0 설치본과 main의 사전은 다릅니다. 최신 Rust·인프라 용어나 한글 발음이 필요하면 main에서 `python3 scripts/dictionary.py --output terms-latest.txt`(Windows는 `python`)로 새 사전을 만듭니다. [사전만 적용하기](README.md#최신-사전만-적용하기)를 따라 기존 사전을 백업하고 개인 항목을 보존하세요. 표제어나 별칭 충돌은 사용자 편집을 우선하고 변경 사항을 알립니다. 앱을 재설치할 필요 없이 메뉴에서 사전을 다시 읽습니다. `리드` → `read`, `라이트` → `write`, `언랩` → `unwrap`으로 확인합니다.
+
 ## 업데이트와 제거
 
 [README의 사전 관리 및 삭제 안내](README.md#업데이트와-삭제)를 따릅니다. 삭제 또는 복구를 요청받지 않았다면 실행 파일, 백업, 개인 사전을 삭제하지 않습니다.

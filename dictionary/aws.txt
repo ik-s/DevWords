@@ -1,0 +1,228 @@
+acm 에이씨엠
+alb 에이엘비
+allow 얼로우
+AmazonMQ 아마존엠큐
+ami 에이엠아이
+Amplify 앰플리파이
+APIGateway 에이피아이게이트웨이
+AppRunner 앱러너
+AppSync 앱싱크
+arn 에이알엔
+asg 에이에스지
+assume_role 어슘언더바롤
+AssumeRole 어슘롤 어쑴롤
+Athena 아테나
+aurora 오로라
+availability_zone 어베일러빌리티존
+aws 에이더블유에스 에이더블류에스
+aws_access_key_id 에이더블유에스액세스키아이디
+aws_autoscaling_group
+aws_caller_identity
+aws_cdk 에이더블유에스씨디케이
+aws_cloudwatch_log_group
+aws_db_instance
+AWS_DEFAULT_REGION
+aws_dynamodb_table
+aws_ecr_repository
+aws_ecs_cluster
+aws_ecs_service
+aws_ecs_task_definition
+aws_eip
+aws_eks_cluster
+aws_eks_node_group
+aws_iam_instance_profile
+aws_iam_policy
+aws_iam_role
+aws_iam_role_policy_attachment
+aws_instance
+aws_internet_gateway
+aws_kms_key
+aws_lambda_function
+aws_launch_template
+aws_lb
+aws_lb_listener
+aws_lb_target_group
+aws_nat_gateway
+AWS_PROFILE
+AWS_REGION
+aws_route53_record
+aws_route53_zone
+aws_route_table
+aws_route_table_association
+aws_s3_bucket
+aws_s3_bucket_policy
+aws_s3_bucket_versioning
+aws_secret_access_key
+aws_security_group
+aws_security_group_rule
+aws_session_token
+aws_sns_topic
+aws_sqs_queue
+aws_subnet
+aws_vpc
+awscli 에이더블유에스씨엘아이
+az 에이제트 에이지
+bastion 배스천 바스티온
+Beanstalk 빈스톡
+Bedrock 베드록 베드락
+boto3 보토쓰리 보토스리
+botocore 보토코어
+boundary 바운더리
+bucket 버킷 버켓
+bucket_policy 버킷폴리시
+Budgets 버짓츠
+cdk 씨디케이 시디케이
+cfn 씨에프엔
+CloudFormation 클라우드포메이션
+CloudFront 클라우드프론트 클라우드프런트
+CloudMap 클라우드맵
+CloudShell 클라우드셸 클라우드쉘
+CloudTrail 클라우드트레일
+CloudWatch 클라우드워치
+CodeArtifact 코드아티팩트
+CodeBuild 코드빌드
+CodeCommit 코드커밋
+CodeDeploy 코드디플로이
+CodePipeline 코드파이프라인
+Cognito 코그니토 코니토
+cold_start 콜드스타트
+ControlTower 컨트롤타워
+CostExplorer 코스트익스플로러
+DataSync 데이터싱크
+ddb 디디비
+dead_letter_queue 데드레터큐
+delete_item
+delete_object
+deny 디나이
+desired_capacity
+desired_count
+DirectConnect 다이렉트커넥트
+dlq 디엘큐
+dms 디엠에스
+DocumentDB 도큐먼트디비
+dynamodb 다이나모디비 다이너모디비
+ebs 이비에스
+ec2 이씨투 이씨이 이시투 이시이
+ecr 이씨알 이시알 이씨아르
+ecs 이씨에스 이시에스
+effect 이펙트
+efs 이에프에스
+eip 이아이피
+eks 이케이에스 이케이에쓰
+elastic_ip 엘라스틱아이피
+ElastiCache 엘라스티캐시 엘라스티캐쉬 일래스티캐시
+ElasticBeanstalk 일래스틱빈스톡 엘라스틱빈스톡 엘라스틱빈스토크
+elb 이엘비
+emr 이엠알
+eni 이엔아이
+EventBridge 이벤트브리지 이벤트브릿지
+execution_role_arn
+failover 페일오버
+Fargate 파게이트
+Firehose 파이어호스
+get_item
+get_object
+Glacier 글래시어 글레이셔
+GlobalAccelerator 글로벌액셀러레이터
+Glue 글루
+gsi 지에스아이
+GuardDuty 가드듀티
+gwlb 지더블유엘비
+health_check 헬스언더바체크
+iam 아이에이엠
+igw 아이지더블유
+image_id
+Inspector 인스펙터
+instance_id
+instance_type 인스턴스타입
+internet_gateway 인터넷게이트웨이
+invocation 인보케이션
+key_name
+key_pair 키페어
+Kinesis 키네시스
+kms 케이엠에스
+LakeFormation 레이크포메이션
+lambda 람다
+launch_template 런치템플릿
+Lightsail 라이트세일
+list_objects_v2
+log_group_name
+lsi 엘에스아이
+max_size
+MemoryDB 메모리디비
+message_group_id
+min_size
+msk 엠에스케이
+multi_az 멀티에이제트
+multipart_upload 멀티파트업로드
+nacl 엔에이씨엘
+nat_gateway 나트게이트웨이 냇게이트웨이
+Neptune 넵튠
+nlb 엔엘비
+on_demand 온디맨드
+OpenSearch 오픈서치
+Organizations 오거나이제이션즈
+ParameterStore 파라미터스토어 패러미터스토어
+partition_key 파티션키
+Polly 폴리
+presigned_url 프리사인드유알엘
+principal 프린시펄
+private_ip
+PrivateLink 프라이빗링크
+provisioned
+public_ip
+put_item
+put_object
+QuickSight 퀵사이트
+rds 알디에스
+read_replica 리드레플리카
+Redshift 레드시프트
+region 리전
+Rekognition 레코그니션
+reserved
+retention 리텐션
+role
+Route53 라우트피프티쓰리 라우트오십삼 라우트오삼 루트피프티쓰리 루트오십삼 루트오삼 라우트피프티스리
+route_table 라우트테이블
+s3 에스쓰리 에스삼 에스스리
+SageMaker 세이지메이커
+sam 에스에이엠
+SecretsManager 시크릿매니저 시크릿츠매니저
+security_group 시큐리티그룹
+security_group_ids
+SecurityHub 시큐리티허브
+ses 에스이에스
+SessionManager 세션매니저
+Shield 실드
+Snowball 스노우볼
+sns 에스엔에스
+sort_key 소트키
+spot 스팟
+sqs 에스큐에스
+ssm 에스에스엠
+StepFunctions 스텝펑션스 스텝펑션즈
+storage_class
+StorageGateway 스토리지게이트웨이
+sts 에스티에스
+subnet 서브넷
+subnet_id
+SystemsManager 시스템즈매니저
+target_group 타겟그룹 타깃그룹
+task_definition 태스크데피니션
+task_role_arn
+Textract 텍스트랙트
+tgw 티지더블유
+TransitGateway 트랜짓게이트웨이
+trust_policy 트러스트폴리시
+TrustedAdvisor 트러스티드어드바이저
+update_item
+user_data 유저데이터
+versioning 버저닝
+visibility_timeout
+vpc 브이피씨 브이피시
+vpc_endpoint 브이피씨엔드포인트
+vpc_id
+vpc_peering 브이피씨피어링
+waf 더블유에이에프 와프
+WellArchitected 웰아키텍티드
+XRay 엑스레이

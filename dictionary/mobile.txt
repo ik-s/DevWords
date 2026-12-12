@@ -28,7 +28,7 @@ fileprivate
 findViewById
 flutter 플러터
 foundation
-Future
+Future 퓨처
 FutureBuilder
 guard
 hilt 힐트
@@ -64,8 +64,7 @@ Published
 reactnative 리액트네이티브
 RecyclerView 리사이클러뷰
 remember
-Result
-retain
+retain 리테인
 retrofit 레트로핏
 riverpod 리버팟
 room
@@ -93,7 +92,6 @@ UITableView
 UIView
 UIViewController 유아이뷰컨트롤러
 unowned
-unwrap
 URLRequest
 URLSession
 viewDidAppear
@@ -102,6 +100,6 @@ ViewHolder 뷰홀더
 ViewModel 뷰모델
 viewModelScope
 viewWillAppear
-weak
+weak 위크
 widget 위젯
 ZStack 지스택

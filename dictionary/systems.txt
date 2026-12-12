@@ -1,11 +1,11 @@
 _exit
-acquire
+acquire 어콰이어
 address
 addrinfo
 AF_INET
 AF_INET6
 AF_UNIX
-alarm
+alarm 알람
 alignment
 allocation
 alu 에이엘유
@@ -20,7 +20,7 @@ bandwidth
 big_endian
 bios 바이오스
 bit
-blocking
+blocking 블로킹
 boot
 bootloader 부트로더
 branch 브랜치
@@ -31,10 +31,10 @@ buffer
 BUFSIZ
 bus
 byte
-cache
+cache 캐시 캐쉬
 cas
 CFLAGS
-chdir
+chdir 씨에이치디아이알
 chgrp
 chmod
 chown
@@ -46,18 +46,18 @@ CLOCK_MONOTONIC
 CLOCK_REALTIME
 clock_t
 close_range
-closedir
+closedir 클로즈디아이알 클로즈디렉토리
 coherence
 compare_exchange
-concurrency
+concurrency 컨커런시
 condition_variable
-context
+context 컨텍스트
 context_switch
 copy_on_write
 cow
-cp
+cp 씨피
 cpu 씨피유 시피유
-creat
+creat 크리앳
 critical_section
 cut
 d_ino
@@ -65,10 +65,10 @@ d_name
 deadlock 데드락 데드록
 deallocation
 debian 데비안
-decode
+decode 디코드
 demand_paging
 descriptor
-detach
+detach 디태치 디테치
 df
 DIR
 directory
@@ -81,8 +81,8 @@ dlsym
 dram 디램
 du
 dup 듀프
-dup2 듀프투
-dup3
+dup2 듀프투 덥투
+dup3 듀프쓰리 덥쓰리
 dynamic_linking
 EACCES
 EAGAIN
@@ -101,7 +101,7 @@ ENOSYS
 environ
 EOF
 EPIPE
-epoll
+epoll 이폴
 epoll_create
 epoll_create1
 epoll_ctl
@@ -109,7 +109,7 @@ EPOLL_CTL_ADD
 EPOLL_CTL_DEL
 EPOLL_CTL_MOD
 epoll_event
-epoll_wait
+epoll_wait 이폴웨이트
 EPOLLET
 EPOLLIN
 EPOLLOUT
@@ -118,11 +118,11 @@ EWOULDBLOCK
 exception
 execl 엑섹엘
 execle
-execlp
-execute
+execlp 엑섹엘피
+execute 엑시큐트
 execv
 execve 엑섹브이이
-execvp
+execvp 엑섹브이피
 execvpe
 F_GETFD
 F_GETFL
@@ -133,41 +133,42 @@ fcfs 에프씨에프에스
 fchdir
 fchmod
 fchown
-fcntl 에프컨트롤
+fcntl 에프컨트롤 에프씨엔티엘
 FD_CLOEXEC
 FD_CLR
 FD_ISSET
 fd_set
 FD_ZERO
-fdatasync
+fdatasync 에프데이터싱크
 fdopen
 fedora
 feof
 ferror
 fexecve
-fflush
-fgetc
+fflush 에프플러시 에프플러쉬
+fgetc 에프겟씨
 fileno
 filesystem
 flock
-fork 포크함수
+flush 플러시 플러쉬
+fork 포크함수 포크
 forwarding
 fpu
-fputc
+fputc 에프풋씨
 fragmentation
 freeaddrinfo
 freopen
-fstat
+fstat 에프스탯
 fstatat
-fsync
+fsync 에프싱크
 ftok 에프토크 에프톡
-ftruncate 에프트런케이트
+ftruncate 에프트런케이트 에프트렁케이트
 getaddrinfo
 GETALL
 getc
 getcwd
 getegid
-getenv
+getenv 겟엔브이
 geteuid
 getgid
 gethostbyname
@@ -215,7 +216,7 @@ inotify_add_watch
 inotify_init
 instruction
 interrupt 인터럽트
-ioctl
+ioctl 아이오컨트롤
 ios 아이오에스
 iostat
 iovec
@@ -237,7 +238,7 @@ kernel 커널
 key_t
 kill
 killpg
-latency
+latency 레이턴시
 lchown
 ld
 ldd
@@ -255,7 +256,7 @@ longjmp
 ls
 lseek 엘시크
 lsof
-lstat
+lstat 엘스탯
 ltrace
 macos 맥오에스
 madvise
@@ -268,7 +269,7 @@ MAP_SHARED
 memory
 miss
 mkdtemp
-mkfifo 엠케이피포
+mkfifo 엠케이피포 엠케이파이포
 mknod
 mkstemp
 mlfq
@@ -295,9 +296,9 @@ msg_qbytes
 msg_qnum
 msgbuf
 msgctl 엠에스지컨트롤
-msgget 엠에스지겟
-msgrcv 엠에스지리시브
-msgsnd 엠에스지샌드 엠에스지센드
+msgget 엠에스지겟 메시지겟 메세지겟
+msgrcv 엠에스지리시브 메시지리시브
+msgsnd 엠에스지샌드 엠에스지센드 메시지센드
 msqid
 msqid_ds
 msync
@@ -307,12 +308,12 @@ munlock
 munmap 엠언맵
 mutex 뮤텍스
 mv
-nanosleep
+nanosleep 나노슬립
 nibble
 nice
 nm
-nonblocking
-notify
+nonblocking 논블로킹
+notify 노티파이
 notifyAll
 ntohl
 ntohs
@@ -333,7 +334,7 @@ objdump
 off_t
 opcode 옵코드
 openat
-opendir
+opendir 오픈디아이알 오픈디렉토리
 optarg
 optind
 orphan 고아프로세스
@@ -344,9 +345,9 @@ page_table
 paging
 parallelism
 PATH_MAX
-pause
+pause 포즈
 pcb 피씨비
-pclose
+pclose 피클로즈
 permission
 pgrep
 phony
@@ -354,27 +355,26 @@ pid 피아이디
 pid_t
 pipe 파이프
 pipe2
-pipeline 파이프라인
 pkill
 pollfd
 POLLIN
 POLLOUT
-popen
+popen 피오픈
 posix 포직스
 posix_spawn
 posix_spawnp
 ppid
 ppoll
-pread
+pread 피리드
 preadv
 preemption
 priority
-process
+process 프로세스
 PROT_EXEC
 PROT_NONE
 PROT_READ
 PROT_WRITE
-ps
+ps 피에스
 pselect
 pstree
 pthread 피스레드 피쓰레드
@@ -394,19 +394,19 @@ pthread_cond_signal
 pthread_cond_t
 pthread_cond_timedwait
 pthread_cond_wait
-pthread_create 피스레드크리에이트
+pthread_create 피스레드크리에이트 피쓰레드크리에이트
 pthread_detach
 pthread_equal
-pthread_exit
-pthread_join 피스레드조인
+pthread_exit 피스레드엑시트
+pthread_join 피스레드조인 피쓰레드조인
 pthread_kill
 pthread_mutex_destroy
 pthread_mutex_init
 PTHREAD_MUTEX_INITIALIZER
-pthread_mutex_lock
+pthread_mutex_lock 피스레드뮤텍스락
 pthread_mutex_t
 pthread_mutex_trylock
-pthread_mutex_unlock
+pthread_mutex_unlock 피스레드뮤텍스언락
 pthread_once
 pthread_rwlock_destroy
 pthread_rwlock_init
@@ -422,25 +422,25 @@ pthread_t
 pty
 putc
 putenv
-pwrite
+pwrite 피라이트
 pwritev
 quantum
 race_condition
 ram
-readdir
+readdir 리드디아이알 리드디렉토리
 readelf
 readlink
-readv
+readv 리드브이
 realpath
 recvmsg
 redirection
-register
-release
+register 레지스터
+release 릴리스 릴리즈
 relocation
 rewinddir
 risc
 rlimit
-rm
+rm 알엠
 rom
 round_robin 라운드로빈
 rusage
@@ -465,6 +465,7 @@ sched_setscheduler
 sched_yield
 scheduler 스케줄러
 scheduling
+seek 시크
 SEEK_CUR
 SEEK_END
 SEEK_SET
@@ -472,20 +473,20 @@ seekdir
 segmentation
 select 셀렉트
 sem_close
-sem_destroy
+sem_destroy 셈디스트로이
 sem_flg
 sem_getvalue
-sem_init
+sem_init 셈이닛
 sem_num
 sem_op
 sem_open
-sem_post
+sem_post 셈포스트
 sem_t
 sem_timedwait
 sem_trywait
 SEM_UNDO
 sem_unlink
-sem_wait
+sem_wait 셈웨이트
 semaphore 세마포어
 sembuf
 semctl 셈컨트롤
@@ -499,7 +500,7 @@ sendfile
 sendmsg
 SETALL
 setbuf
-setenv
+setenv 셋엔브이
 setitimer
 setjmp
 setpgid
@@ -522,10 +523,10 @@ shm_segsz
 shm_unlink
 SHM_UNLOCK
 shmaddr
-shmat 에스에이치엠앳 쉠앳
-shmctl 에스에이치엠컨트롤 쉠컨트롤
-shmdt 에스에이치엠디티 쉠디티
-shmget 에스에이치엠겟 쉠겟 에스에이치엠게트
+shmat 에스에이치엠앳 쉠앳 쉼앳
+shmctl 에스에이치엠컨트롤 쉠컨트롤 쉼컨트롤
+shmdt 에스에이치엠디티 쉠디티 쉼디티
+shmget 에스에이치엠겟 쉠겟 에스에이치엠게트 쉼겟
 shmid
 shmid_ds
 SIG_BLOCK
@@ -586,7 +587,7 @@ sockaddr_un
 socketpair
 socklen_t
 SOL_SOCKET
-spawn
+spawn 스폰
 spinlock 스핀락
 sram 에스램
 srtf
@@ -602,7 +603,7 @@ st_nlink
 st_size
 st_uid
 starvation 스타베이션
-stat
+stat 스탯
 static_linking
 stdarg
 stdbool
@@ -615,12 +616,12 @@ stdint
 stdout 에스티디아웃 스탠다드아웃
 STDOUT_FILENO
 strace 에스트레이스
-strerror
+strerror 스트에러
 strftime
 swapfile
 symbol_table
 symlink 심링크
-sync
+sync 싱크
 synchronization
 syscall 시스콜
 sysconf
@@ -628,11 +629,12 @@ syslog
 tcgetattr
 tcsetattr
 tee
+tell
 telldir
 termios
 thrashing
-thread
-throughput
+thread 스레드 쓰레드
+throughput 스루풋
 time_t
 timerfd_create
 timespec
@@ -642,7 +644,7 @@ tmpfile
 tpu 티피유
 tr
 trap
-tty
+tty 티티와이
 ualarm
 ubuntu 우분투
 uefi 유이이에프아이
@@ -656,12 +658,12 @@ unistd
 unix 유닉스
 unlink 언링크
 unlinkat
-unlock
+unlock 언락
 unsetenv
-usleep
+usleep 유슬립
 vfork
 vmstat
-wait 웨이트함수
+wait 웨이트함수 웨이트
 wait3
 wait4
 waitid
@@ -680,7 +682,7 @@ WNOHANG
 word
 working_set
 writeback
-writev
+writev 라이트브이
 WSTOPSIG
 WTERMSIG
 WUNTRACED

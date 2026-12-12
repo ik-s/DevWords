@@ -1,6 +1,6 @@
 also
 annotation 어노테이션
-apply
+apply 어플라이
 ArrayDeque
 Arrays
 asList
@@ -11,7 +11,7 @@ BigInteger
 BufferedReader 버퍼드리더
 BufferedWriter
 charAt
-collect
+collect 콜렉트 컬렉트
 Collectors
 companion
 Comparable 컴퍼러블
@@ -85,7 +85,7 @@ parseLong
 PathVariable
 persistence
 PostMapping
-println 프린트엘엔
+println 프린트엘엔 프린트라인
 PriorityQueue 프라이어리티큐
 reflection
 reified
@@ -100,7 +100,7 @@ Scanner 스캐너
 sealed
 serializable
 serialization
-service
+service 서비스
 servlet 서블릿
 setOf
 skip
@@ -125,8 +125,8 @@ toString 투스트링
 toUpperCase
 transactional 트랜잭셔널
 TreeSet
-trim
-use
+trim 트림
+use 유즈
 val
 valueOf
 var

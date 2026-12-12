@@ -1,5 +1,5 @@
 accuracy
-action
+action 액션
 activation
 adam
 agent
@@ -39,7 +39,7 @@ decision_tree
 decoder 디코더
 dense
 descent
-describe
+describe 디스크라이브
 diffusion
 dl
 dropna
@@ -49,15 +49,15 @@ einsum
 embedding 임베딩
 encoder 인코더
 epoch 에포크 에폭
-evaluate
+evaluate 이밸류에이트
 eye
 f1 에프원
-feature
+feature 피처
 figure
 fillna
 fine_tuning 파인튜닝
 fit
-flatten
+flatten 플래튼
 gan 지에이엔
 gelu
 gpt 지피티
@@ -70,14 +70,13 @@ huggingface 허깅페이스
 hyperparameter
 iloc
 inference 인퍼런스
-info
+info 인포
 iteration
 jax
 keras 케라스
 kmeans 케이민즈
 knn 케이엔엔
 langchain 랭체인
-layer
 layernorm 레이어놈
 learning_rate
 linspace
@@ -156,7 +155,7 @@ subplot
 svd 에스브이디
 svm 에스브이엠
 tanh
-target
+target 타깃 타겟
 temperature
 tensor 텐서
 tensorflow 텐서플로 텐서플로우

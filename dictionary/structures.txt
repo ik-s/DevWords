@@ -1,4 +1,4 @@
-add
+add 애드
 addFirst
 addLast
 adjacency_list
@@ -22,7 +22,6 @@ bitset 비트셋
 bloom_filter
 bst 비에스티
 btree 비트리
-bucket
 capacity
 chaining
 child
@@ -30,7 +29,7 @@ circular_buffer
 circular_queue
 clear 클리어
 collision
-contains 컨테인즈
+contains 컨테인즈 컨테인스
 containsKey 컨테인즈키
 count 카운트
 Counter
@@ -71,7 +70,7 @@ heappop 힙팝
 heappush 힙푸시
 heapreplace
 height
-index
+index 인덱스
 insert 인서트
 insort
 insort_left
@@ -80,13 +79,13 @@ is_empty
 is_full
 isEmpty 이즈엠프티
 isFull 이즈풀
-items
+items 아이템즈
 iterator 이터레이터
-keys
+keys 키즈
 keySet
 leaf
 left
-length 렝스 랭스
+length 렝스 랭스 렝쓰 렌스
 lfu 엘에프유
 lifo 리포 라이포
 linked_list
@@ -101,9 +100,9 @@ min_heap
 multimap 멀티맵
 multiset 멀티셋
 namedtuple
-next
+next 넥스트
 nlargest
-node
+node 노드
 nsmallest
 offer
 OrderedDict
@@ -119,7 +118,7 @@ pop_back 팝백
 pop_front 팝프론트
 popleft 팝레프트
 prefix_sum
-prev
+prev 프리브
 priority_queue 우선순위큐
 probing
 push 푸시 푸쉬
@@ -132,8 +131,8 @@ radix_tree
 rbtree
 red_black_tree
 remove 리무브
-reserve
-resize
+reserve 리저브
+resize 리사이즈
 reverse 리버스
 reversed 리버스드
 right
@@ -142,10 +141,10 @@ root
 segment_tree 세그먼트트리
 sentinel
 set
-shrink_to_fit
+shrink_to_fit 슈링크투핏
 size 사이즈
 skiplist 스킵리스트
-sort
+sort 소트
 sorted 소티드
 sparse_table 스파스테이블
 stack
@@ -160,7 +159,7 @@ tuple
 unordered_map 언오더드맵
 unordered_set 언오더드셋
 upper_bound 어퍼바운드
-values
+values 밸류즈
 vector
 vectorize
 visited 비지티드

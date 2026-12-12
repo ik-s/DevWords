@@ -1,16 +1,15 @@
-abort
-accumulate
+abort 어보트
+accumulate 어큐뮬레이트
 adjacent_find
 argc
 argv
-assert
-atof
-atoi
+assert 어서트
+atof 에이투에프
+atoi 에이투아이
 atol
 auto
-bind
 bsearch
-calloc 캘록
+calloc 캘록 칼록
 cbegin
 cend
 cerr
@@ -20,97 +19,97 @@ cmake 씨메이크
 const_cast
 const_iterator
 constexpr 콘스트익스프르
-copy
+copy 카피
 count_if
 cout 씨아웃
 dynamic_cast
 emplace_front
 endl 엔드엘
-errno
-exit
+errno 에러넘버
+exit 엑시트 엑싯
 explicit
 fclose 에프클로즈
-fgets 에프겟츠
+fgets 에프겟츠 에프겟에스
 fill
-find_if
+find_if 파인드이프
 fopen 에프오픈
 forward
-fprintf
-fputs
-fread
-free
+fprintf 에프프린트에프
+fputs 에프풋츠
+fread 에프리드
+free 프리
 friend
-fscanf
-fseek
-ftell
-fwrite
+fscanf 에프스캔에프
+fseek 에프시크
+ftell 에프텔
+fwrite 에프라이트
 gcc 지씨씨
 gdb 지디비
-getchar
+getchar 겟차 겟캐릭터
 getline 겟라인
 ifstream
 inline
 int32_t
 int64_t
 iostream 아이오스트림
-main
-make_pair
-make_shared
-make_unique
+main 메인
+make_pair 메이크페어
+make_shared 메이크셰어드
+make_unique 메이크유니크
 makefile 메이크파일
-malloc 말록 멀록
-max_element
-memcmp
-memcpy 멤카피
-memmove
+malloc 말록 멀록 맬록
+max_element 맥스엘리먼트
+memcmp 멤컴페어
+memcpy 멤카피 멤코피
+memmove 멤무브
 memset 멤셋
-min_element
-move
+min_element 민엘리먼트
+move 무브
 noexcept
 ofstream
 pair
-perror
+perror 피에러
 pointer
 printf 프린트에프
-putchar
-puts
+putchar 풋차 풋캐릭터
+puts 풋츠 풋스
 qsort
 raii 알에이아이아이
 rand
 rbegin
-realloc 리얼록
+realloc 리얼록 리앨록
 reinterpret_cast
 remove_if
 rend
-rewind
+rewind 리와인드
 scanf 스캔에프
-shared_ptr
+shared_ptr 셰어드포인터 쉐어드포인터
 size_t
 sizeof 사이즈오브
-snprintf
+snprintf 에스엔프린트에프
 sprintf 에스프린트에프
 srand
 static_cast
-std
+std 에스티디
 stdio
 stdlib
 stl 에스티엘
-strcat
+strcat 스트링캣
 strchr
 strcmp 스트링컴페어
 strcpy 스트링카피
 strcpy_s
 strdup
 stringstream
-strlen 스트링렝스
+strlen 스트링렝스 스트링렌 에스티알렌
 strncmp
 strncpy
 strstr
-strtok
+strtok 스트링토큰
 strtol
 template 템플릿
 tie
-transform
+transform 트랜스폼
 typedef 타입데프
 typename
 uint16_t
@@ -118,9 +117,9 @@ uint32_t
 uint64_t
 uint8_t 유인트팔
 unique
-unique_ptr
+unique_ptr 유니크포인터
 valgrind 발그라인드
 virtual
 wchar
 wchar_t
-weak_ptr
+weak_ptr 위크포인터

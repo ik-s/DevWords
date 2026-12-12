@@ -1,28 +1,29 @@
-accept
+accept 억셉트 액셉트
 ack
 apache 아파치
 api 에이피아이
 application
 arp 에이알피
-availability
-backend
+attach 어태치
+availability 어베일러빌리티
+backend 백엔드
 bgp 비지피
 bluetooth
-bridge
 broadcast 브로드캐스트
 broker
 cdn 씨디엔
 checksum 체크섬
-cidr 사이더
+cidr 사이더 씨아이디알
 circuit_breaker
 client
 congestion
-connect
+connect 커넥트
 consensus
 consistency
 cookie
 datagram 데이터그램
 dhcp 디에이치씨피
+disconnect 디스커넥트
 distributed
 dns 디엔에스
 domain
@@ -52,7 +53,7 @@ ipv4 아이피브이포
 ipv6 아이피브이식스
 kafka 카프카
 lan
-listen
+listen 리슨
 load_balancer
 localhost 로컬호스트
 long_polling
@@ -77,21 +78,22 @@ payload 페이로드
 physical
 polling
 pop3 팝쓰리
-port
+port 포트
 post
 producer
 protobuf 프로토버프
-publish
+publish 퍼블리시 퍼블리쉬
 pubsub 펍섭
 qos 큐오에스
 quic
 quorum
 rabbitmq 래빗엠큐
 raft
-recv
-recvfrom
+receive
+recv 리시브 레시브
+recvfrom 리시브프롬
 redirect 리다이렉트
-replication
+replication 레플리케이션
 request 리퀘스트
 response 리스폰스
 rest 레스트
@@ -104,22 +106,22 @@ rst
 rtt 알티티
 sdk 에스디케이
 segment
-send
-sendto
+send 센드 샌드
+sendto 센드투
 server
 session
 sftp
-shutdown
+shutdown 셧다운
 smtp 에스엠티피
 socket 소켓
 sse 에스에스이
 ssh 에스에스에이치
 ssl 에스에스엘
 status
+stop 스톱 스탑
 streaming
-subnet 서브넷
 subnetting 서브네팅
-subscribe
+subscribe 서브스크라이브
 syn
 tcp 티씨피
 timeout 타임아웃
@@ -131,6 +133,7 @@ transport
 ttl
 udp 유디피
 unicast 유니캐스트
+unsubscribe 언서브스크라이브
 uri 유알아이
 url 유알엘
 vlan

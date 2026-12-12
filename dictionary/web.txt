@@ -1,10 +1,10 @@
-absolute
+absolute 앱솔루트
 addEventListener 애드이벤트리스너
 ajax 에이잭스
 allSettled
 angular 앵귤러
 animation
-appendChild
+appendChild 어펜드차일드
 assign
 axios 액시오스 악시오스
 babel 바벨
@@ -22,17 +22,17 @@ children
 chunk
 classList
 className
-clearInterval
-clearTimeout
+clearInterval 클리어인터벌
+clearTimeout 클리어타임아웃
 color
 component 컴포넌트
 computed
-concat
+concat 콘캣
 console
 consumer
 cors 코르스
 createContext
-createElement
+createElement 크리에이트엘리먼트
 createRoot
 csr 씨에스알
 css 씨에스에스 시에스에스
@@ -54,7 +54,7 @@ exclude
 express 익스프레스
 extract
 fetch 페치
-findIndex
+findIndex 파인드인덱스
 flex
 flexbox 플렉스박스
 form
@@ -63,7 +63,7 @@ fragment 프래그먼트
 freeze
 fromEntries
 fulfilled
-getAttribute
+getAttribute 겟어트리뷰트
 getElementById 겟엘리먼트바이아이디
 getElementsByClassName
 grid
@@ -74,9 +74,9 @@ hooks
 href
 html 에이치티엠엘
 hydration 하이드레이션
-includes
+includes 인클루즈
 indexedDB
-indexOf
+indexOf 인덱스오브
 infer
 innerHTML
 innerText
@@ -87,15 +87,14 @@ isNaN
 jest 제스트
 jsx 제이에스엑스
 keyof
-label
-lastIndexOf
+label 레이블 라벨
+lastIndexOf 라스트인덱스오브
 layout
 localStorage 로컬스토리지
 margin
 media
 memo
 microtask
-mount
 mounted
 nestjs 네스트제이에스
 never
@@ -111,8 +110,8 @@ opacity
 outerHTML
 overflow
 padding
-parse
-parseFloat
+parse 파스
+parseFloat 파스플로트
 partial
 pending
 pick
@@ -123,7 +122,7 @@ position
 prettier 프리티어
 preventDefault 프리벤트디폴트
 props 프롭스
-provider
+provider 프로바이더
 puppeteer 퍼피티어
 pwa 피더블유에이
 querySelector 쿼리셀렉터
@@ -137,38 +136,38 @@ readonlyarray
 recoil
 record
 redux 리덕스
-ref
-reject
+ref 레프
+reject 리젝트
 rejected
 relative
-removeChild
-removeEventListener
-render
-replaceAll
+removeChild 리무브차일드
+removeEventListener 리무브이벤트리스너
+render 렌더
+replaceAll 리플레이스올
 requestAnimationFrame
-resolve
+resolve 리졸브
 responsive
 rotate
 router 라우터
 satisfies
-scale
+scale 스케일
 selector 셀렉터
 sessionStorage 세션스토리지
-setAttribute
+setAttribute 셋어트리뷰트
 setInterval 셋인터벌
 setTimeout 셋타임아웃
 setup
-shift
-slice
+shift 시프트
+slice 슬라이스
 some
 spa 에스피에이
 span
-splice
+splice 스플라이스
 spread
 src
 ssg 에스에스지
 ssr 에스에스알
-state
+state 스테이트
 sticky
 stopPropagation
 stringify 스트링기파이
@@ -187,8 +186,8 @@ translate
 tsx 티에스엑스
 typeof
 unknown
-unmount
-unshift
+unmount 언마운트
+unshift 언시프트
 useCallback 유즈콜백 유스콜백
 useContext 유즈컨텍스트
 useEffect 유즈이펙트 유스이펙트

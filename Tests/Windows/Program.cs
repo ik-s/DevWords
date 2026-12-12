@@ -30,6 +30,9 @@ foreach (var line in data.Split('\n'))
     {
         Check(fields[i] + " ", fields[0] + " ");
         Check(fields[i] + "는 ", fields[0] + "는 ");
+        if (!engine.DoubleSpace(fields[i] + "  ", out string before, out string after) ||
+            before != fields[i] + "  " || after != fields[0] + " ")
+            throw new Exception("Double space alias: " + fields[i]);
         aliases++;
     }
 }

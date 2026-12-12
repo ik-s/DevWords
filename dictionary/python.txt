@@ -18,27 +18,31 @@ argparse
 args
 asyncio 어싱크아이오
 AttributeError
+average 애버리지
 beautifulsoup 뷰티풀수프
 bin
 black
 breakpoint
 bytearray
-bytes
+bytes 바이츠
 calendar
 callable
-capitalize
+cancel 캔슬
+capitalize 캐피털라이즈
 ceil
 celery
-choice
+choice 초이스
 chr
 classmethod
-close
+close 클로즈 클로스
 collections 컬렉션즈
+compare 컴페어
 compile
 complex
 comprehension
 conda 콘다
 contextlib
+convert 컨버트
 coroutine 코루틴
 cos
 create_task
@@ -47,29 +51,32 @@ datetime
 decimal
 def
 delattr
+divide 디바이드
 divmod
 django 장고
-dump
-dumps
+dump 덤프
+dumps 덤프스
 elif 엘리프
-endswith
-enumerate 이뉴머레이트
+encode 인코드
+endswith 엔즈위드
+enumerate 이뉴머레이트 이뉴머레잇
 eval
-exec 엑섹
+exec 엑섹 이그젝 엑젝
 exp
 fastapi 패스트에이피아이
 FileNotFoundError
-filter
+filter 필터
 fixture 픽스처
 flask 플라스크
-floor
-format
+floor 플로어
+format 포맷 포멧
 fractions
 frozenset
 functools 펑툴즈
 gather
 generator 제너레이터
 getattr
+getitem
 globals
 hasattr
 heapq 힙큐
@@ -79,7 +86,8 @@ ImportError
 IndexError
 inf
 input 인풋
-inspect
+inspect 인스펙트
+invoke 인보크
 ipython 아이파이썬
 isalnum
 isalpha
@@ -87,98 +95,121 @@ isdigit
 isinstance 이즈인스턴스
 isspace
 issubclass
-iter
+iter 이터
 itertools 이터툴즈
-join
+join 조인
 jupyter 주피터
 KeyError
 kwargs
 len
-load
+load 로드
 loads
 locals
 log
-logging
-lower
-lstrip
+logging 로깅
+lower 로워
+lstrip 엘스트립
 math
-max
+max 맥스
+maximum 맥시멈
 memoryview
 min
+minimum 미니멈
 mock
+multiply 멀티플라이
 multiprocessing
 mypy
 nan
 oct
-open
+open 오픈
 ord
 pass
-patch
+patch 패치
 pathlib
 pi
 pickle
 pip
 poetry
+popitem 팝아이템
 pow
 print 프린트
 pydantic 파이댄틱
 pyenv
 pylint
 pytest 파이테스트
-raise
+raise 레이즈
 randint
-random
+random 랜덤
 randrange
 range 레인지
-read
-read_csv
+read 리드 리이드
+read_bytes 리드바이츠
+read_csv 리드시에스브이 리드씨에스브이
+read_excel 리드엑셀
+read_json 리드제이슨
+read_text 리드텍스트
+readable 리더블
+readinto 리드인투
 readline 리드라인
-readlines
-reduce
+readlines 리드라인즈 리드라인스
+reconnect 리커넥트
+reduce 리듀스
 replace 리플레이스
 repr
 requests
 rfind
-round
-rstrip
+round 라운드
+rstrip 알스트립
 ruff
 run
 RuntimeError
-sample
+sample 샘플
+save 세이브
 scrapy
 seed
+seekable 시커블
 setattr
+setdefault 셋디폴트
 setuptools
-shuffle
+shuffle 셔플
 sin
-sleep
-split 스플릿
-splitlines
+sleep 슬립
+split 스플릿 스플리트
+splitlines 스플릿라인즈
 sqlalchemy
 sqrt 스퀘어루트
-startswith
+startswith 스타츠위드
 staticmethod
 statistics
 StopIteration
 str
 strip 스트립
 subprocess
+subtract 서브트랙트
 sum
 tan
 threading
 time
 timedelta
 title
-to_csv
+to_csv 투시에스브이
+to_excel 투엑셀
+to_json 투제이슨
 traceback
 TypeError
 unittest 유닛테스트
-upper
+upper 어퍼
+validate 밸리데이트
 ValueError
 venv 브이이엔브이
+verify 베리파이
 virtualenv
 wheel
 with
-write
+writable 라이터블
+write 라이트 롸이트
+write_bytes 라이트바이츠
+write_text 라이트텍스트
+writelines 라이트라인즈
 zfill
 zip

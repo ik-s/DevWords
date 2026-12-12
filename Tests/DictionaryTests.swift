@@ -31,6 +31,8 @@ import Foundation
       for alias in fields.dropFirst() {
         precondition(engine.match(alias + " ")?.1 == name + " ", alias)
         precondition(engine.match(alias + "는 ")?.1 == name + "는 ", alias)
+        let double = engine.doubleSpace(alias + "  ")
+        precondition(double?.0 == alias + "  " && double?.1 == name + " ", alias)
         aliases += 1
       }
     }

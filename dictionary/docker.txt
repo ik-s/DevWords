@@ -1,0 +1,109 @@
+additional_contexts
+alpine 알파인
+always 올웨이즈
+ARG
+bind 바인드
+bridge 브리지 브릿지
+buildctl 빌드씨티엘
+buildkit 빌드킷
+buildx 빌드엑스
+busybox 비지박스
+cache_from 캐시프롬
+cache_to 캐시투
+cap_add
+cap_drop
+cgroup 씨그룹 시그룹
+cgroups 씨그룹스
+CMD 씨엠디 시엠디
+compose 컴포즈 컴포스
+configs 컨피그스
+container 컨테이너 콘테이너
+container_name 컨테이너네임
+containerd 컨테이너디
+crun
+depends_on 디펜즈온 디펜드온
+develop
+distroless 디스트로리스
+docker 도커
+dockerd 도커디
+DockerDesktop 도커데스크톱 도커데스크탑
+dockerfile 도커파일
+dockerfile_inline 도커파일인라인
+DockerHub 도커허브
+dockerignore 도커이그노어
+down 다운
+ENTRYPOINT 엔트리포인트
+env_file 엔브이파일
+events 이벤트스
+expose 익스포즈
+extra_hosts 엑스트라호스트
+force 포스
+Harbor 하버
+HEALTHCHECK 헬스체크
+history 히스토리
+host_ip
+image 이미지
+images 이미지즈
+interactive 인터랙티브
+interval 인터벌
+ipvlan 아이피브이랜
+kaniko 카니코
+labels
+layer 레이어
+login 로그인
+logout 로그아웃
+logs 로그스 로그즈
+macvlan 맥브이랜
+MAINTAINER 메인테이너
+mount 마운트
+namespaces 네임스페이시스
+nerdctl 너드씨티엘
+network 네트워크
+network_mode 네트워크모드
+networks 네트워크스
+no_cache 노캐시
+OCI 오씨아이
+ONBUILD 온빌드
+overlay 오버레이
+overlayfs 오버레이에프에스
+platforms
+podman 포드맨 팟맨
+portainer 포테이너
+ports 포트스
+privileged 프리빌리지드
+profiles 프로파일스
+prune 프룬 프륜
+quiet
+read_only 리드온리
+registry 레지스트리
+replicas 레플리카스
+replicated 레플리케이티드
+restart 리스타트
+restart_policy 리스타트폴리시
+retries 리트라이즈
+rmi 알엠아이
+rootless 루트리스
+runc 런씨 런시
+scratch 스크래치
+secrets 시크릿츠
+service_completed_successfully
+service_healthy 서비스헬시
+service_started
+services
+shm_size
+skopeo 스코피오
+start_period 스타트피리어드
+stats 스탯츠
+stdin_open
+stop_grace_period
+STOPSIGNAL 스톱시그널
+swarm 스웜
+tmpfs 티엠피에프에스
+unpause 언포즈
+untag 언태그
+up
+veth
+volume 볼륨
+volumes 볼륨스
+WORKDIR 워크디렉토리 워크디렉터리 워크디아이알
+working_dir 워킹디렉토리

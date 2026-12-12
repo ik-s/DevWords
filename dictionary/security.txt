@@ -17,12 +17,11 @@ csp
 csrf 씨에스알에프
 decryption
 des
-digest
+digest 다이제스트
 ecc
 encryption
 escaping
 hmac 에이치맥
-iam 아이에이엠
 integrity
 jwt 제이더블유티 제이더블류티
 md5 엠디파이브
@@ -35,19 +34,19 @@ owasp 오와스프
 passkey 패스키
 password
 plaintext
-policy
+policy 폴리시 폴리씨
 privacy
 private_key
 privilege
 public_key
-rbac 알백
+rbac 알백 알비에이씨
 risk
 rsa 알에스에이
 salt
 sandbox 샌드박스
 sanitization
 scrypt
-secret
+secret 시크릿
 sha
 sha256 에스에이치에이이오육
 signature

@@ -1,0 +1,325 @@
+actix 액틱스
+actix_web 액틱스웹
+alloc
+and_modify 앤드모디파이
+and_then 앤드덴 앤드댄
+anyhow 애니하우
+as_bytes 애즈바이츠
+as_deref 애즈디레프
+as_deref_mut 애즈디레프뮤트
+as_mut 애즈뮤트 에즈뮤트
+as_ref 애즈레프 에즈레프
+as_slice 애즈슬라이스
+as_str 애즈스트링 애즈에스티알
+AsMut
+AsRef
+assert_eq 어서트이큐
+assert_ne 어서트엔이
+associated_type 어소시에이티드타입
+async_std 어싱크에스티디
+async_trait 어싱크트레이트
+AsyncBufReadExt
+AsyncRead 어싱크리드
+AsyncReadExt 어싱크리드이엑스티
+AsyncWrite 어싱크라이트
+AsyncWriteExt 어싱크라이트이엑스티
+AtomicBool 아토믹불
+AtomicUsize 아토믹유사이즈
+available_parallelism
+axum 액섬 엑섬
+BinaryHeap 바이너리힙
+blanket_implementation
+block_on 블록온
+borrow 보로우 버로우 보로
+borrow_checker 보로우체커 버로우체커 보로체커 버로체커
+borrow_mut 보로우뮤트
+borrowed 보로우드
+borrowing 보로잉 버로잉 보로윙
+bound 바운드
+bounds
+Box 박스
+BTreeMap 비트리맵
+BTreeSet 비트리셋
+BufRead 버프리드 버퍼리드
+BufReader 버프리더 버퍼리더
+BufWriter 버프라이터 버퍼라이터
+by_ref 바이레프
+cargo 카고 카르고
+catch_unwind 캐치언와인드
+Cell
+cfg 씨에프지
+chain 체인
+char_indices
+chars 차스 차즈
+checked_add 체크드애드
+checked_div
+checked_mul
+checked_sub
+chunks 청크스
+chunks_exact
+clap 클랩
+clippy 클리피
+clone_from 클론프롬
+cloned 클론드
+Condvar 콘드바
+contains_key 컨테인즈언더바키
+copied 카피드
+core
+crate 크레이트 크레잇
+crates 크레이츠
+create_dir 크리에이트디렉토리
+create_dir_all 크리에이트디렉토리올
+crossbeam 크로스빔
+CStr
+CString 씨스트링
+current_dir 커런트디렉토리
+dbg 디비지
+debug_assert 디버그어서트
+dedup 디덥
+dependencies 디펜던시즈
+deref 디레프
+deref_mut
+DerefMut 디레프뮤트
+derive 디라이브
+diesel 디젤
+downgrade 다운그레이드
+drain 드레인
+dyn 디와이엔
+edition 에디션
+elision 일리전
+ends_with 엔즈언더바위드
+eprint 이프린트
+eprintln 이프린트엘엔
+Eq
+Err
+expect 익스펙트 엑스펙트
+expect_err 익스펙트에러
+extern 익스턴
+f32 에프삼십이
+f64 에프육십사
+features 피처스
+fetch_add 페치애드
+fetch_sub 페치서브
+FFI 에프에프아이
+filter_map 필터맵
+find_map 파인드맵
+first 퍼스트
+flat_map 플랫언더바맵
+fmt 에프엠티
+fn 에프엔
+fold 폴드
+for_each 포언더바이치
+forget 포겟
+Formatter 포매터
+from_fn 프롬에프엔
+from_iter 프롬이터
+from_slice 프롬슬라이스
+from_str 프롬스트링 프롬에스티알
+from_utf8 프롬유티에프에이트
+from_utf8_lossy 프롬유티에프에이트로시
+FromStr
+futures 퓨처스
+generics 제네릭스
+get_mut 겟뮤트
+get_or_insert 겟오어인서트
+get_or_insert_with 겟오어인서트위드
+hyper 하이퍼
+i128 아이일이팔
+i16 아이십육
+i32 아이삼십이
+i64 아이육십사
+i8 아이팔
+impl 임플 아이엠피엘
+inlining 인라이닝
+inspect_err 인스펙트에러
+into_boxed_slice
+into_bytes 인투바이츠
+into_inner 인투이너
+into_iter 인투이터
+IntoIterator 인투이터레이터
+is_err 이즈에러
+is_none 이즈넌 이즈논
+is_ok 이즈오케이
+is_some 이즈썸
+is_some_and 이즈썸앤드
+isize 아이사이즈
+iter_mut 이터뮤트 이터머트
+join_all 조인올
+JoinHandle 조인핸들
+JoinSet 조인셋
+last 라스트
+LazyLock 레이지락
+lifetime 라이프타임
+lifetimes 라이프타임즈
+lines 라인즈
+macro 매크로
+macro_rules 매크로룰스
+map_err 맵에러
+map_or 맵오어
+map_or_else 맵오어엘스
+map_while 맵와일
+match 매치
+match_indices 매치인디시즈
+matches 매치즈
+max_by_key 맥스바이키
+mem
+min_by_key 민바이키
+mpsc 엠피에스씨
+mut 뮤트 머트
+MutexGuard 뮤텍스가드
+next_back 넥스트백
+nightly 나이틀리
+no_main 노메인
+no_std 노에스티디
+nth
+Ok 오케이
+ok_or 오케이오어
+ok_or_else 오케이오어엘스
+Once 원스
+OnceCell 원스셀
+OnceLock 원스락
+oneshot 원샷
+OpenOptions 오픈옵션스
+Option 옵션
+or_default 오어디폴트
+or_else 오어엘스
+or_insert 오어인서트
+or_insert_with 오어인서트위드
+Ordering 오더링
+OsString 오에스스트링
+overflowing_add
+owned 오운드
+ownership 오너십 오너쉽
+panic 패닉
+par_iter 패럴렐이터
+PartialEq 파셜이큐
+PartialOrd 파셜오드
+PathBuf 패스버프
+peekable 피커블
+PhantomData 팬텀데이터
+pin
+pin_mut 핀뮤트
+prelude 프렐루드
+proc_macro 프로시저럴매크로 프록매크로
+pub 퍼브
+push_str 푸시스트링 푸쉬스트링
+raw_pointer 로우포인터
+rayon 레이온
+Rc 알씨
+read_dir 리드언더바디렉토리
+read_exact 리드이그젝트 리드이그잭트 리드엑젝트
+read_line 리드언더바라인 리드언더스코어라인
+read_to_end 리드투엔드
+read_to_string 리드투스트링
+read_until 리드언틸
+Receiver 리시버
+recv_timeout 리시브타임아웃
+RefCell 레프셀 레프쎌
+Relaxed 릴랙스드
+remove_dir_all
+remove_file 리무브파일
+repeat 리피트
+reqwest
+Result 리절트 리졸트 리설트
+rev 레브
+rust 러스트
+rust_analyzer 러스트애널라이저 러스트아날라이저
+rustacean 러스타시안
+rustc 러스트씨 러스트시
+rustdoc 러스트독 러스트닥
+rustfmt 러스트포맷 러스트포멧 러스트에프엠티
+rustlings 러스틀링스
+rustup 러스트업
+RwLock 알더블유락 리드라이트락
+saturating_add 새츄레이팅애드
+scan 스캔
+select_all 셀렉트올
+Sender 센더
+SeqCst
+serde 서드 서디 서데 세르데
+serde_json 서디제이슨 세르데제이슨 서드제이슨 서데제이슨
+size_of 사이즈언더바오브
+Sized 사이즈드
+skip_while 스킵와일
+SocketAddr 소켓어드레스
+sort_by 소트바이
+sort_by_key 소트바이키
+sort_unstable 소트언스테이블
+spawn_blocking 스폰블로킹
+split_at 스플릿앳
+split_at_mut 스플릿앳뮤트
+split_off 스플릿오프
+split_once 스플릿원스
+split_whitespace 스플릿화이트스페이스
+sqlx 에스큐엘엑스
+stable 스테이블
+starts_with 스타츠언더바위드
+StdinLock
+StdoutLock
+step_by 스텝바이
+strip_prefix 스트립프리픽스
+strip_suffix 스트립서픽스
+strong_count 스트롱카운트
+sync_channel 싱크채널
+take 테이크
+take_while 테이크와일
+TcpListener 티씨피리스너
+TcpSocket 티씨피소켓
+TcpStream 티씨피스트림
+thiserror 디스에러
+to_owned 투오운드 투오운
+to_string 투언더바스트링
+to_vec 투벡
+todo 투두
+tokio 토키오
+toolchain 툴체인
+tracing_subscriber
+trait 트레이트 트레잇
+trait_object 트레이트오브젝트
+traits 트레이츠
+trim_end 트림엔드
+trim_start 트림스타트
+try_borrow 트라이보로우
+try_borrow_mut 트라이보로우뮤트
+try_fold 트라이폴드
+try_for_each 트라이포이치
+try_from 트라이언더바프롬
+try_into 트라이언더바인투 트라이언더스코어인투
+try_join 트라이조인
+try_recv 트라이리시브
+TryFrom 트라이프롬
+TryInto 트라이인투
+turbofish 터보피시 터보피쉬
+u128 유일이팔
+u16 유십육
+u32 유삼십이
+u64 유육십사
+u8 유팔
+UdpSocket 유디피소켓
+unchecked_add
+unimplemented 언임플리멘티드
+Unpin 언핀
+unreachable 언리처블
+unsafe 언세이프
+unsafe_code 언세이프코드
+UnsafeCell 언세이프셀
+unsized 언사이즈드
+unwind 언와인드
+unwrap 언랩 언렙
+unwrap_err 언랩에러
+unwrap_or 언랩오어 언랩오얼
+unwrap_or_default 언랩오어디폴트
+unwrap_or_else 언랩오어엘스 언랩오얼엘스
+upgrade 업그레이드
+usize 유사이즈
+var_os
+vec 브이이씨
+VecDeque 벡데크 벡덱
+wasm_bindgen
+weak_count 위크카운트
+with_capacity 위드캐퍼시티 위드캐파시티
+workspace 워크스페이스
+wrapping_add 래핑애드
+write_all 라이트올
+write_fmt 라이트에프엠티
+writeln 라이트엘엔

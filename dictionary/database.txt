@@ -6,19 +6,19 @@ and
 as
 asc
 avg
-backup
+backup 백업
 between
 candidate
 cardinality
 cascade
 cassandra 카산드라
-check
+check 체크
 coalesce 코얼레스
 column
 commit 커밋
 connection
 constraint
-create
+create 크리에이트
 crud 크루드 씨알유디
 cte 씨티이
 cursor
@@ -32,14 +32,13 @@ dense_rank
 desc
 dirty_read
 dml 디엠엘
-drop
-dynamodb 다이나모디비
+drop 드롭 드랍
 eager
 elasticsearch 엘라스틱서치
 erd 이알디
 etl 이티엘
 exists
-explain
+explain 익스플레인
 firebase 파이어베이스
 firestore 파이어스토어
 flink 플링크
@@ -53,7 +52,7 @@ groupBy
 hadoop 하둡
 having
 inner
-into
+into 인투
 is
 isolation
 jdbcTemplate
@@ -104,7 +103,7 @@ read_committed
 redis 레디스
 references
 relation
-rename
+rename 리네임
 repeatable_read
 replica 레플리카
 restore
@@ -129,8 +128,8 @@ table
 tcl
 transaction 트랜잭션
 trigger
-truncate
-update
+truncate 트렁케이트
+update 업데이트
 upsert 업서트
 view
 warehouse

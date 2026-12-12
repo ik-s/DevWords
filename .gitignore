@@ -9,3 +9,5 @@ bin/
 obj/
 .vs/
 *.user
+
+/terms-latest.txt

@@ -12,7 +12,8 @@ TOPICS = {
     "c_cpp": "C · C++ · STL",
     "python": "Python · 표준 라이브러리 · Django · FastAPI",
     "jvm": "Java · Kotlin · Spring",
-    "native": "Rust · Go · C# / .NET",
+    "rust": "Rust · Cargo · 표준 라이브러리 · Tokio",
+    "native": "Go · C# / .NET",
     "web": "HTML · CSS · JavaScript · TypeScript · React · Vue",
     "mobile": "Swift · iOS · Android · Flutter",
     "systems": "운영체제 · 컴퓨터 구조 · 동시성",
@@ -21,7 +22,10 @@ TOPICS = {
     "security": "정보보안 · 인증 · 암호학",
     "ml": "머신러닝 · 딥러닝 · NLP · 데이터 분석",
     "graphics": "그래픽스 · 게임 개발 · Unity",
-    "tools": "Git · 셸 · 클라우드 · 개발 도구 · 테스트",
+    "docker": "Docker · Compose · 컨테이너",
+    "aws": "AWS · 클라우드 서비스 · 인프라 리소스",
+    "devops": "DevOps · Kubernetes · Terraform · CI/CD · 관측성",
+    "tools": "Git · 셸 · 개발 도구 · 테스트",
 }
 
 
