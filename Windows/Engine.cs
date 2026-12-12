@@ -51,6 +51,17 @@ namespace DevWords
             return hangul && words.TryGetValue(keys.ToString(), out result) ? result : null;
         }
 
+        public bool DoubleSpace(string prefix, out string before, out string after)
+        {
+            before = after = null;
+            if (string.IsNullOrEmpty(prefix) || prefix.Length < 3) return false;
+            var suffix = prefix.Substring(prefix.Length - 2);
+            if (" .\u00a0".IndexOf(suffix[0]) < 0 || " \u00a0".IndexOf(suffix[1]) < 0) return false;
+            if (!Match(prefix.Substring(0, prefix.Length - 2) + " ", out string source, out after)) return false;
+            before = source.Substring(0, source.Length - 1) + suffix;
+            return true;
+        }
+
         public bool Match(string prefix, out string before, out string after)
         {
             before = after = null;

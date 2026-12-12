@@ -55,6 +55,16 @@ struct DictionaryEngine {
     }
     return nil
   }
+  // Called only after two separate Space presses. macOS can substitute ". " for them.
+  func doubleSpace(_ prefix: String) -> (String, String)? {
+    let suffix = prefix.suffix(2)
+    guard suffix.count == 2, let first = suffix.first, let last = suffix.last,
+      " .\u{a0}".contains(first), " \u{a0}".contains(last),
+      let (before, after) = match(String(prefix.dropLast(2)) + " ")
+    else { return nil }
+    return (String(before.dropLast()) + suffix, after)
+  }
+
   func match(_ prefix: String) -> (String, String)? {
     guard let boundary = prefix.last, " \u{a0}.,!?()[]{}:;/".contains(boundary) else { return nil }
     let w = String(

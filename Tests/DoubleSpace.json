@@ -1,0 +1,20 @@
+[
+  ["피포  ", "fifo "],
+  ["랴래는  ", "fifo는 "],
+  ["노ㅡㅎㄷㅅ  ", "shmget "],
+  ["여기서 사용하는 함수가 피포이다. ", "fifo이다 "],
+  ["인큐\u00a0 ", "enqueue "],
+  ["디큐 \u00a0", "dequeue "],
+  ["유즈스테이트\u00a0\u00a0", "useState "],
+  ["스택  ", null],
+  ["피포 ", null],
+  ["피포", null],
+  ["피포   ", null],
+  ["피포, ", null],
+  ["피포\n ", null],
+  ["피포\t ", null],
+  ["prefix피포  ", null],
+  ["fifo  ", null],
+  ["  ", null],
+  ["", null]
+]

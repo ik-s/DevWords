@@ -14,6 +14,12 @@ void Check(string typed, string expected)
 }
 var examples = JsonSerializer.Deserialize<string[][]>(File.ReadAllText("Tests/examples.json"));
 foreach (var row in examples) Check(row[0], row[1]);
+var doubles = JsonSerializer.Deserialize<string[][]>(File.ReadAllText("Tests/DoubleSpace.json"));
+foreach (var row in doubles) {
+    bool found = engine.DoubleSpace(row[0], out string before, out string after);
+    if (found != (row[1] != null) || after != row[1] || (found && !row[0].EndsWith(before,StringComparison.Ordinal)))
+        throw new Exception("Double space: " + row[0]);
+}
 int words = 0, aliases = 0;
 foreach (var line in data.Split('\n'))
 {
@@ -28,4 +34,4 @@ foreach (var line in data.Split('\n'))
     }
 }
 if (words != engine.WordCount || aliases != engine.AliasCount) throw new Exception("Dictionary count mismatch");
-Console.WriteLine($"Passed {examples.Length} cases, {words} entries and {aliases} aliases with particles.");
+Console.WriteLine($"Passed {examples.Length + doubles.Length} cases, {words} entries and {aliases} aliases with particles.");

@@ -13,6 +13,14 @@ import Foundation
       precondition(result?.1 == expected, "입력 \(typed) 결과 \(String(describing:result))")
       if let (before, _) = result { precondition(typed.hasSuffix(before)) }
     }
+    let doubles = try JSONDecoder().decode(
+      [[String?]].self, from: Data(contentsOf: URL(fileURLWithPath: "Tests/DoubleSpace.json")))
+    for row in doubles {
+      let typed = row[0]!
+      let result = engine.doubleSpace(typed)
+      precondition(result?.1 == row[1], "double space: \(typed)")
+      if let (before, _) = result { precondition(typed.hasSuffix(before)) }
+    }
     var words = 0
     var aliases = 0
     for line in data.split(separator: "\n") where !line.hasPrefix("#") {
@@ -27,6 +35,6 @@ import Foundation
       }
     }
     precondition(engine.english.count == words && engine.aliases.count == aliases)
-    print("통과 · 예문 \(examples.count)개 · 표제어 \(words)개 · 별칭 \(aliases)개와 조사 결합")
+    print("통과 · 예문 \(examples.count + doubles.count)개 · 표제어 \(words)개 · 별칭 \(aliases)개와 조사 결합")
   }
 }

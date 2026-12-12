@@ -3,14 +3,14 @@
 이 문서는 사용자의 맥 또는 Windows PC에서 명령을 실행할 수 있는 AI 에이전트와 직접 설치하는 개발자를 위한 안내서입니다. 마우스로 설치하려면 [README의 설치하기](README.md#설치하기)를 참고하세요.
 
 > **복사해서 요청하기**
-> https://github.com/ik-s/DevWords 의 INSTALL.md를 읽고 내 컴퓨터에 DevWords를 설치하고 실행해 줘. 기존 개인 사전은 보존하고, 권한과 노션에서의 변환을 확인해 줘.
+> https://github.com/ik-s/DevWords 의 INSTALL.md를 읽고 내 컴퓨터에 DevWords를 설치하고 실행해 줘. 기존 개인 사전은 보존하고, 권한과 편집기에서의 변환을 확인해 줘.
 
 ## 먼저 확인할 사항
 
 1. **실제 대상 컴퓨터**에서 작업하는지 확인합니다. 원격 Linux 샌드박스, WSL, 브라우저만 제공되는 환경에서는 호스트 PC에 설치할 수 없습니다. 이 경우 [공식 릴리스](https://github.com/ik-s/DevWords/releases/latest)와 해당 플랫폼의 수동 설치 단계만 안내하세요.
-2. macOS 13 이상 또는 Windows 10/11 데스크톱을 대상으로 합니다. Windows에는 .NET Framework 4.8 이상이 필요합니다. 설치본은 Git, Python, Swift, .NET SDK 없이 실행합니다. 노션 **데스크톱 앱**이 있어야 본문 변환을 확인할 수 있습니다.
+2. macOS 13 이상 또는 Windows 10/11 데스크톱을 대상으로 합니다. Windows에는 .NET Framework 4.8 이상이 필요합니다. 설치본은 Git, Python, Swift, .NET SDK 없이 실행합니다. 노션은 필수 설치 항목이 아닙니다. 이전 버전과 달리 기본 모드가 여러 앱에 적용되는 점을 먼저 설명하세요.
 3. 실행 중인 DevWords와 이전 설치 경로를 확인합니다. 이미 작동 중이면 먼저 아래의 작동 확인을 진행하세요. 새 버전 설치가 필요할 때만 기존 앱을 메뉴에서 종료하고 앱과 개인 사전을 별도 위치에 백업합니다. 기존 `terms.txt`를 덮어쓰거나 로그인 항목을 임의로 추가하지 마세요.
-4. 배포 파일은 [ik-s/DevWords v0.2.0](https://github.com/ik-s/DevWords/releases/tag/v0.2.0)의 고정 URL만 사용합니다. 아래 명령은 다운로드 후 SHA-256을 대조합니다. 불일치하면 실행하지 마세요. 같은 릴리스에 게시한 해시로 다운로드 손상을 검사할 수 있지만 개발자 신원을 증명하지는 않습니다.
+4. 배포 파일은 [ik-s/DevWords v0.3.0](https://github.com/ik-s/DevWords/releases/tag/v0.3.0)의 고정 URL만 사용합니다. 아래 명령은 다운로드 후 SHA-256을 대조합니다. 불일치하면 실행하지 마세요. 같은 릴리스에 게시한 해시로 다운로드 손상을 검사할 수 있지만 개발자 신원을 증명하지는 않습니다.
 5. macOS 배포본은 임시 서명이며 Apple 공증이 없고 Windows 배포본은 서명되지 않았습니다. 보안 경고, 차단, 권한 승인을 자동으로 우회하지 않습니다. 비밀번호나 인증 코드를 채팅으로 받지 마세요. 차단된 경우 사용자에게 화면에 표시된 문제와 [소스 빌드](#소스-빌드)를 안내하세요.
 
 ## macOS
@@ -33,7 +33,7 @@ ls -d /Applications/DevWords.app "$HOME/Applications/DevWords.app" "$HOME/Applic
 ```sh
 (
   set -eu
-  base=https://github.com/ik-s/DevWords/releases/download/v0.2.0
+  base=https://github.com/ik-s/DevWords/releases/download/v0.3.0
   file=DevWords-macOS.dmg
   tmp=$(mktemp -d)
   dest="$HOME/Applications/DevWords.app"
@@ -61,7 +61,7 @@ pgrep -x DevWords
 cat "$HOME/Library/Application Support/DevWords/.permission-status"
 ```
 
-실행 중인 프로세스와 이번 실행에서 갱신된 `ready`를 함께 확인합니다. `permission-needed`는 승인이 필요한 상태입니다. 메뉴 막대에서 `한→en`이 보이고 일시 정지가 풀려 있어야 합니다. 과거 버전은 상태 파일 위치가 다를 수 있습니다.
+실행 중인 프로세스와 이번 실행에서 갱신된 `ready`를 함께 확인합니다. `permission-needed`는 승인이 필요한 상태입니다. 메뉴 막대에서 `한→en ②`가 보이면 여러 앱 모드입니다. `paused`이면 사용자가 꺼 둔 상태이므로 요청 없이 켜지 마세요. 과거 버전은 상태 파일 위치가 다를 수 있습니다.
 
 ## Windows
 
@@ -77,7 +77,7 @@ Test-Path "$env:LOCALAPPDATA\DevWords\DevWords.exe"
 
 ```powershell
 $ErrorActionPreference = 'Stop'
-$base = 'https://github.com/ik-s/DevWords/releases/download/v0.2.0'
+$base = 'https://github.com/ik-s/DevWords/releases/download/v0.3.0'
 $tmp = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
 New-Item -ItemType Directory -Path $tmp | Out-Null
 $file = 'DevWords-Setup.exe'
@@ -102,20 +102,22 @@ Test-Path (Join-Path ([Environment]::GetFolderPath('Programs')) 'DevWords.lnk')
 
 ## 작동 확인
 
-사용자가 노션 데스크톱의 **빈 일반 본문 줄**에서 한글 두벌식으로 직접 확인하도록 안내하세요. 기존 강의 노트나 공유 문서에 테스트 문구를 임의로 입력하지 않습니다.
+사용자가 평소 쓰는 편집기의 **빈 일반 본문 줄**에서 한글 두벌식으로 직접 확인하도록 안내하세요. 기존 강의 노트나 공유 문서에 테스트 문구를 임의로 입력하지 않습니다.
 
-| 입력 후 공백 | 기대 결과 |
+기본값 **여러 앱 · 스페이스 두 번**에서 한 번만 누르면 변환되지 않아야 합니다. 0.8초 안에 연속 두 번 누르면 일치하는 단어만 교체하고 공백 하나를 남깁니다. **변환 끄기**도 확인하세요. **노션 전용**을 고른 경우에만 노션 데스크톱에서 한 번으로 변환합니다.
+
+| 입력 후 스페이스 두 번 | 기대 결과 |
 |---|---|
 | 피포는 | fifo는 |
 | 랴래 | fifo |
 | 노ㅡㅎㄷㅅ | shmget |
 | 스택 | 스택 |
 
-글자가 선택되기만 하거나 변환이 안 되면 변환을 일시 정지하고 앱 버전, 노션 데스크톱 여부, 권한과 사전 상태, 일반 본문인지 확인합니다. Windows에서는 일반 권한으로 노션과 DevWords를 실행하고 구분 키를 조금 천천히 눌러 봅니다. 노션에 접근할 수 없거나 사용자가 직접 검증하지 않았다면 **설치·실행 확인, 실제 입력 미확인**으로 구별해 보고하세요.
+글자가 선택되기만 하거나 변환이 안 되면 변환을 일시 정지하고 앱 버전, 변환 모드, 편집기 이름, 권한과 사전 상태, 일반 본문인지 확인합니다. Windows에서는 일반 권한으로 편집기와 DevWords를 실행하고 구분 키를 조금 천천히 눌러 봅니다. 편집기에 접근할 수 없거나 사용자가 직접 검증하지 않았다면 **설치·실행 확인, 실제 입력 미확인**으로 구별해 보고하세요.
 
 ## 소스 빌드
 
-릴리스 사용이 어렵고 사용자가 소스 빌드를 원하면 신뢰한 저장소를 새 폴더에 복제합니다. `git clone --branch v0.2.0 --depth 1 https://github.com/ik-s/DevWords.git` 후 `DevWords` 폴더에서 진행합니다.
+릴리스 사용이 어렵고 사용자가 소스 빌드를 원하면 신뢰한 저장소를 새 폴더에 복제합니다. `git clone --branch v0.3.0 --depth 1 https://github.com/ik-s/DevWords.git` 후 `DevWords` 폴더에서 진행합니다.
 
 - macOS에서 Xcode 또는 Command Line Tools, Python 3가 필요합니다. `./scripts/install.sh`는 검사·빌드 후 사용자 폴더에 설치합니다. 실행 중인 앱이 있으면 중단하며 기존 설치를 백업합니다.
 - Windows에서 Python 3와 .NET SDK 8이 필요합니다. `./scripts/windows-check.ps1` 실행 후 `.build\DevWords-Setup.exe`를 실행합니다. 로컬 정책상 스크립트가 차단되면 정책을 약화하지 말고 스크립트의 개별 빌드 명령을 검토 후 사용하세요.

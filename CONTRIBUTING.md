@@ -41,6 +41,6 @@ Windows에서는 PowerShell로 `python scripts/dictionary.py --readme`와 `./scr
 
 위 macOS 명령 중 첫 명령은 중복과 형식을 검사하고 README의 분야별 개수를 다시 계산합니다. 두 번째는 실제 변환 엔진으로 사전의 모든 별칭과 조사 결합, [공통 회귀 테스트 예문](Tests/examples.json)를 검사합니다. 마지막은 macOS에서 `.build/DevWords.app`과 `.build/terms.txt`를 만듭니다. 실행 중인 앱은 변경하지 않습니다.
 
-새 분야를 만들 때는 `dictionary/분야명.txt`와 [TOPICS](scripts/dictionary.py)에 같은 파일 이름을 등록하세요. 변환 규칙을 바꿀 때는 [Swift](Sources/Terms.swift)와 [C#](Windows/Engine.cs)에 같은 규칙을 적용하세요. 오변환 수정 시에는 가능하면 문제가 된 예문을 테스트에 추가하세요. 앱 동작을 바꿨다면 노션 일반 본문에서 한글 입력, 영타 오입력, 조사, 빠른 연속 입력과 다른 앱에서의 동작도 확인해 주세요.
+새 분야를 만들 때는 `dictionary/분야명.txt`와 [TOPICS](scripts/dictionary.py)에 같은 파일 이름을 등록하세요. 변환 규칙을 바꿀 때는 [Swift](Sources/Terms.swift)와 [C#](Windows/Engine.cs)에 같은 규칙을 적용하세요. 오변환 수정 시에는 가능하면 문제가 된 예문을 테스트에 추가하세요. 앱 동작을 바꿨다면 여러 앱 모드와 노션 전용 모드, 변환 끄기, 빠른 연속 입력, 사전 미등록 단어 보존을 확인해 주세요. [두 번 공백 예문](Tests/DoubleSpace.json)도 두 엔진에서 검사합니다.
 
 직접 작성했거나 MIT로 배포할 권리가 있는 자료만 제출해 주세요. 보내 주신 코드와 사전 항목에는 이 저장소의 [MIT 라이선스](LICENSE)가 적용됩니다.

@@ -1,4 +1,5 @@
 import ApplicationServices
+import Carbon
 import Cocoa
 
 let files = FileManager.default
@@ -32,10 +33,25 @@ do {
   exit(1)
 }
 var engine = DictionaryEngine("")
-var enabled = true
+let settings = UserDefaults.standard
+var enabled = !settings.bool(forKey: "paused")
+var notionOnly = settings.bool(forKey: "notionOnly")
+var firstSpace: (pid: pid_t, time: TimeInterval)?
+let excludedApps: Set<String> = [
+  "com.apple.Terminal", "com.googlecode.iterm2", "com.apple.loginwindow",
+  "com.apple.keychainaccess", "com.apple.Passwords", "com.1password.1password",
+  "com.bitwarden.desktop", "com.mitchellh.ghostty", "dev.warp.Warp-Stable",
+]
+func accepts(_ app: NSRunningApplication) -> Bool {
+  guard app.processIdentifier != ProcessInfo.processInfo.processIdentifier,
+    !IsSecureEventInputEnabled()
+  else { return false }
+  if notionOnly { return app.bundleIdentifier == "notion.id" }
+  return !excludedApps.contains(app.bundleIdentifier ?? "")
+}
 var monitor: Any?
 var pending: DispatchWorkItem?
-let target = "notion.id"
+
 func attr(_ e: AXUIElement, _ key: String) -> CFTypeRef? {
   var v: CFTypeRef?
   AXUIElementCopyAttributeValue(e, key as CFString, &v)
@@ -65,17 +81,25 @@ func read(_ e: AXUIElement, _ loc: Int, _ len: Int) -> String? {
 }
 func correct(_ pid: pid_t) {
   guard enabled, let active = NSWorkspace.shared.frontmostApplication,
-    active.bundleIdentifier == target, active.processIdentifier == pid
+    accepts(active), active.processIdentifier == pid
   else { return }
   let a = AXUIElementCreateApplication(pid)
   AXUIElementSetMessagingTimeout(a, 0.12)
   guard let f = attr(a, "AXFocusedUIElement") else { return }
   let e = f as! AXUIElement
-  guard attr(e, "AXRole") as? String == "AXTextArea", let r = selection(e), r.length == 0,
+  var writable: DarwinBoolean = false
+  guard let role = attr(e, "AXRole") as? String, ["AXTextArea", "AXTextField"].contains(role),
+    (attr(e, "AXSubrole") as? String) != "AXSecureTextField",
+    attr(e, "AXProtectedContent") as? Bool != true,
+    attr(e, "AXEnabled") as? Bool != false,
+    AXUIElementIsAttributeSettable(e, "AXSelectedTextRange" as CFString, &writable) == .success,
+    writable.boolValue, let r = selection(e), r.length == 0,
     r.location > 1
   else { return }
   let n = min(48, r.location)
-  guard let prefix = read(e, r.location - n, n), let (before, after) = engine.match(prefix) else {
+  guard let prefix = read(e, r.location - n, n),
+    let (before, after) = notionOnly ? engine.match(prefix) : engine.doubleSpace(prefix)
+  else {
     return
   }
   let count = before.utf16.count
@@ -96,7 +120,8 @@ func correct(_ pid: pid_t) {
   guard let pos = selection(e), pos.location == start, pos.length == count,
     attr(e, "AXSelectedText") as? String == before,
     NSWorkspace.shared.frontmostApplication?.processIdentifier == pid,
-    let currentFocus = attr(a, "AXFocusedUIElement"), CFEqual(currentFocus, e)
+    !IsSecureEventInputEnabled(), let currentFocus = attr(a, "AXFocusedUIElement"),
+    CFEqual(currentFocus, e)
   else {
     if let s = selection(e), s.location == start, s.length == count {
       selectRange(e, r.location, 0)
@@ -115,29 +140,53 @@ func correct(_ pid: pid_t) {
     usleep(6000)
   }
 }
-var lastReady: Bool?
+var lastReady: String?
 func refresh() {
-  bar.button?.title = !AXIsProcessTrusted() ? "한→en!" : enabled ? "한→en" : "한→en ⏸"
-  if AXIsProcessTrusted() && monitor == nil {
+  let trusted = AXIsProcessTrusted()
+  bar.button?.title = !enabled ? "한→en ⏸" : !trusted ? "한→en!" : notionOnly ? "한→en N" : "한→en ②"
+  toggle.title = enabled ? "변환 끄기" : "변환 켜기"
+  universal.state = notionOnly ? .off : .on
+  legacy.state = notionOnly ? .on : .off
+  if !enabled || !trusted {
+    if let current = monitor {
+      NSEvent.removeMonitor(current)
+      monitor = nil
+    }
+    firstSpace = nil
+    pending?.cancel()
+  }
+  if enabled && trusted && monitor == nil {
     monitor = NSEvent.addGlobalMonitorForEvents(matching: [
       .keyDown, .leftMouseDown, .rightMouseDown,
     ]) { event in
       pending?.cancel()
-      guard enabled, event.type == .keyDown, let active = NSWorkspace.shared.frontmostApplication,
-        active.bundleIdentifier == target,
-        event.modifierFlags.intersection([.command, .option, .control]).isEmpty,
-        [49, 43, 47, 44, 41, 18, 25, 29, 33, 30].contains(Int(event.keyCode))
+      let previous = firstSpace
+      firstSpace = nil
+      guard enabled, event.type == .keyDown, !event.isARepeat,
+        let active = NSWorkspace.shared.frontmostApplication, accepts(active),
+        event.modifierFlags.intersection([.command, .option, .control]).isEmpty
       else { return }
       let pid = active.processIdentifier
+      if notionOnly {
+        guard [49, 43, 47, 44, 41, 18, 25, 29, 33, 30].contains(Int(event.keyCode)) else { return }
+      } else {
+        guard event.keyCode == 49, !event.modifierFlags.contains(.shift) else { return }
+        guard let previous, previous.pid == pid, event.timestamp > previous.time,
+          event.timestamp - previous.time <= 0.8
+        else {
+          firstSpace = (pid, event.timestamp)
+          return
+        }
+      }
       let task = DispatchWorkItem { correct(pid) }
       pending = task
       DispatchQueue.main.asyncAfter(deadline: .now() + 0.035, execute: task)
     }
   }
-  let ready = AXIsProcessTrusted() && monitor != nil
+  let ready = !enabled ? "paused" : trusted && monitor != nil ? "ready" : "permission-needed"
   if lastReady != ready {
     lastReady = ready
-    try? (ready ? "ready" : "permission-needed").write(
+    try? ready.write(
       to: dictionary.deletingLastPathComponent().appendingPathComponent(".permission-status"),
       atomically: true, encoding: .utf8)
   }
@@ -145,7 +194,14 @@ func refresh() {
 class Actions: NSObject {
   @objc func pause(_ item: NSMenuItem) {
     enabled.toggle()
-    item.title = enabled ? "일시 정지" : "변환 재개"
+    settings.set(!enabled, forKey: "paused")
+    refresh()
+  }
+  @objc func choose(_ item: NSMenuItem) {
+    firstSpace = nil
+    pending?.cancel()
+    notionOnly = item === legacy
+    settings.set(notionOnly, forKey: "notionOnly")
     refresh()
   }
   @objc func edit() { NSWorkspace.shared.open(dictionary) }
@@ -155,7 +211,7 @@ class Actions: NSObject {
       return
     }
     engine = DictionaryEngine(contents)
-    info.title = "노션 전용 · 영어 \(engine.english.count)개 · 별칭 \(engine.aliases.count)개"
+    info.title = "영어 \(engine.english.count)개 · 별칭 \(engine.aliases.count)개"
   }
   @objc func restore() {
     let prompt = NSAlert()
@@ -186,7 +242,16 @@ func add(_ name: String, _ fn: Selector) {
   item.target = actions
   menu.addItem(item)
 }
-add("일시 정지", #selector(Actions.pause(_:)))
+let toggle = NSMenuItem(title: "변환 끄기", action: #selector(Actions.pause(_:)), keyEquivalent: "")
+let universal = NSMenuItem(
+  title: "여러 앱 · 스페이스 두 번", action: #selector(Actions.choose(_:)), keyEquivalent: "")
+let legacy = NSMenuItem(
+  title: "노션 전용 · 공백 한 번 또는 문장부호", action: #selector(Actions.choose(_:)), keyEquivalent: "")
+for item in [toggle, universal, legacy] {
+  item.target = actions
+  menu.addItem(item)
+}
+menu.addItem(.separator())
 add("용어 사전 편집", #selector(Actions.edit))
 add("사전 다시 읽기", #selector(Actions.reload))
 add("기본 사전 복원", #selector(Actions.restore))
@@ -194,6 +259,6 @@ add("손쉬운 사용 권한 확인", #selector(Actions.permission))
 add("종료", #selector(Actions.quit))
 bar.menu = menu
 actions.reload()
-actions.permission()
+if enabled { actions.permission() } else { refresh() }
 Timer.scheduledTimer(withTimeInterval: 2, repeats: true) { _ in refresh() }
 app.run()
