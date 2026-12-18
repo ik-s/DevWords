@@ -10,7 +10,7 @@
 1. **실제 대상 컴퓨터**에서 작업하는지 확인합니다. 원격 Linux 샌드박스, WSL, 브라우저만 제공되는 환경에서는 호스트 PC에 설치할 수 없습니다. 이 경우 [공식 릴리스](https://github.com/ik-s/DevWords/releases/latest)와 해당 플랫폼의 수동 설치 단계만 안내하세요.
 2. macOS 13 이상 또는 Windows 10/11 데스크톱을 대상으로 합니다. Windows에는 .NET Framework 4.8 이상이 필요합니다. 설치본은 Git, Python, Swift, .NET SDK 없이 실행합니다. 노션은 필수 설치 항목이 아닙니다. 변환을 켜면 접근성을 지원하는 여러 앱에 적용된다는 점을 먼저 설명하세요.
 3. 실행 중인 DevWords와 이전 설치 경로를 확인합니다. 이미 작동 중이면 먼저 아래의 작동 확인을 진행하세요. 새 버전 설치가 필요할 때만 기존 앱을 메뉴에서 종료하고 앱과 개인 사전을 별도 위치에 백업합니다. 기존 `terms.txt`를 덮어쓰거나 로그인 항목을 임의로 추가하지 마세요.
-4. 배포 파일은 [ik-s/DevWords v0.3.0](https://github.com/ik-s/DevWords/releases/tag/v0.3.0)의 고정 URL만 사용합니다. 아래 명령은 다운로드 후 SHA-256을 대조합니다. 불일치하면 실행하지 마세요. 같은 릴리스에 게시한 해시로 다운로드 손상을 검사할 수 있지만 개발자 신원을 증명하지는 않습니다.
+4. 배포 파일은 [ik-s/DevWords v0.4.0](https://github.com/ik-s/DevWords/releases/tag/v0.4.0)의 고정 URL만 사용합니다. 아래 명령은 다운로드 후 SHA-256을 대조합니다. 불일치하면 실행하지 마세요. 같은 릴리스에 게시한 해시로 다운로드 손상을 검사할 수 있지만 개발자 신원을 증명하지는 않습니다.
 5. macOS 배포본은 임시 서명이며 Apple 공증이 없고 Windows 배포본은 서명되지 않았습니다. 보안 경고, 차단, 권한 승인을 자동으로 우회하지 않습니다. 비밀번호나 인증 코드를 채팅으로 받지 마세요. 차단된 경우 사용자에게 화면에 표시된 문제와 [소스 빌드](#소스-빌드)를 안내하세요.
 
 ## macOS
@@ -33,7 +33,7 @@ ls -d /Applications/DevWords.app "$HOME/Applications/DevWords.app" "$HOME/Applic
 ```sh
 (
   set -eu
-  base=https://github.com/ik-s/DevWords/releases/download/v0.3.0
+  base=https://github.com/ik-s/DevWords/releases/download/v0.4.0
   file=DevWords-macOS.dmg
   tmp=$(mktemp -d)
   dest="$HOME/Applications/DevWords.app"
@@ -77,7 +77,7 @@ Test-Path "$env:LOCALAPPDATA\DevWords\DevWords.exe"
 
 ```powershell
 $ErrorActionPreference = 'Stop'
-$base = 'https://github.com/ik-s/DevWords/releases/download/v0.3.0'
+$base = 'https://github.com/ik-s/DevWords/releases/download/v0.4.0'
 $tmp = Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString())
 New-Item -ItemType Directory -Path $tmp | Out-Null
 $file = 'DevWords-Setup.exe'
@@ -104,7 +104,7 @@ Test-Path (Join-Path ([Environment]::GetFolderPath('Programs')) 'DevWords.lnk')
 
 사용자가 평소 쓰는 편집기의 **빈 일반 본문 줄**에서 한글 두벌식으로 직접 확인하도록 안내하세요. 기존 강의 노트나 공유 문서에 테스트 문구를 임의로 입력하지 않습니다.
 
-변환을 켠 상태에서 스페이스를 한 번만 누르면 변환되지 않아야 합니다. 0.8초 안에 연속 두 번 누르면 일치하는 단어만 교체합니다. main에서 빌드한 앱은 변환한 단어 바로 뒤에 커서가 옵니다. v0.3.0 설치본은 사전을 갱신해도 공백 한 칸을 남깁니다. **변환 끄기**도 확인하세요. main 빌드에서는 이전의 노션 전용 설정을 무시합니다. 노션과 일반 편집기 모두 스페이스 두 번으로 확인하세요. v0.3.0에서는 **여러 앱**을 선택하세요.
+변환을 켜면 노션과 일반 편집기에서 같은 방식으로 동작합니다. 스페이스를 한 번 누르면 평소처럼 띄어쓰고, 0.8초 안에 두 번 누르면 일치하는 단어만 변환합니다. 변환한 단어 뒤에는 공백이 남지 않습니다. 이전 노션 전용 설정은 무시하며 켜짐 여부는 유지합니다. **변환 끄기**도 확인하세요.
 
 | 입력 후 스페이스 두 번 | 기대 결과 |
 |---|---|
@@ -117,14 +117,14 @@ Test-Path (Join-Path ([Environment]::GetFolderPath('Programs')) 'DevWords.lnk')
 
 ## 소스 빌드
 
-릴리스 사용이 어렵고 사용자가 소스 빌드를 원하면 신뢰한 저장소를 새 폴더에 복제합니다. `git clone --branch v0.3.0 --depth 1 https://github.com/ik-s/DevWords.git` 후 `DevWords` 폴더에서 진행합니다.
+릴리스 사용이 어렵고 사용자가 소스 빌드를 원하면 신뢰한 저장소를 새 폴더에 복제합니다. `git clone --branch v0.4.0 --depth 1 https://github.com/ik-s/DevWords.git` 후 `DevWords` 폴더에서 진행합니다.
 
 - macOS에서 Xcode 또는 Command Line Tools, Python 3가 필요합니다. `./scripts/install.sh`는 검사·빌드 후 사용자 폴더에 설치합니다. 실행 중인 앱이 있으면 중단하며 기존 설치를 백업합니다.
 - Windows에서 Python 3와 .NET SDK 8이 필요합니다. `./scripts/windows-check.ps1` 실행 후 `.build\DevWords-Setup.exe`를 실행합니다. 로컬 정책상 스크립트가 차단되면 정책을 약화하지 말고 스크립트의 개별 빌드 명령을 검토 후 사용하세요.
 
 ## 최신 사전만 요청받은 경우
 
-v0.3.0 설치본과 main의 사전은 다릅니다. 최신 Rust·인프라 용어나 한글 발음이 필요하면 main에서 `python3 scripts/dictionary.py --output terms-latest.txt`(Windows는 `python`)로 새 사전을 만듭니다. [사전만 적용하기](README.md#최신-사전만-적용하기)를 따라 기존 사전을 백업하고 개인 항목을 보존하세요. 표제어나 별칭 충돌은 사용자 편집을 우선하고 변경 사항을 알립니다. 앱을 재설치할 필요 없이 메뉴에서 사전을 다시 읽습니다. `리드` → `read`, `라이트` → `write`, `언랩` → `unwrap`으로 확인합니다.
+v0.4.0에는 Rust·인프라 용어와 한글 발음이 포함되어 있습니다. 기존 개인 사전은 자동으로 덮어쓰지 않습니다. 새 사전이 필요하면 main에서 `python3 scripts/dictionary.py --output terms-latest.txt`(Windows는 `python`)로 새 사전을 만듭니다. [사전만 적용하기](README.md#최신-사전만-적용하기)를 따라 기존 사전을 백업하고 개인 항목을 보존하세요. 표제어나 별칭 충돌은 사용자 편집을 우선하고 변경 사항을 알립니다. 앱을 재설치할 필요 없이 메뉴에서 사전을 다시 읽습니다. `리드` → `read`, `라이트` → `write`, `언랩` → `unwrap`으로 확인합니다.
 
 ## 업데이트와 제거
 
