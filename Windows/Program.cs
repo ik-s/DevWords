@@ -45,8 +45,9 @@ namespace DevWords
             if (args.Length == 1 && args[0] == "--self-test")
             {
                 var test = new Engine(Resource("terms.txt"));
-                return test.Match("피포는 ", out _, out var output) && output == "fifo는 " &&
-                    test.Match("랴래 ", out _, out output) && output == "fifo " ? 0 : 1;
+                return test.DoubleSpace("피포는  ", out _, out var output) && output == "fifo는" &&
+                    test.DoubleSpace("랴래  ", out _, out output) && output == "fifo" &&
+                    !test.DoubleSpace("피포 ", out _, out _) ? 0 : 1;
             }
             try
             {
@@ -77,7 +78,7 @@ namespace DevWords
         {
             using (var settings = Registry.CurrentUser.CreateSubKey(@"Software\DevWords"))
             using (var editor = new Editor(new Engine(File.ReadAllText(Terms)),
-                Equals(settings.GetValue("Paused"), 1), Equals(settings.GetValue("NotionOnly"), 1)))
+                Equals(settings.GetValue("Paused"), 1)))
             using (var menu = new ContextMenuStrip())
             using (var icon = new NotifyIcon { Icon = SystemIcons.Application, Text = "DevWords · 한영 변환" })
             {
@@ -85,24 +86,15 @@ namespace DevWords
                 info.Enabled = false;
                 menu.Opening += (s,e) => info.Text = $"표제어 {editor.Dictionary.WordCount}개 · 별칭 {editor.Dictionary.AliasCount}개";
                 var pause = menu.Items.Add("");
-                var universal = new ToolStripMenuItem("여러 앱 · 스페이스 두 번");
-                var legacy = new ToolStripMenuItem("노션 전용 · 공백 한 번 또는 문장부호");
-                menu.Items.Add(universal);
-                menu.Items.Add(legacy);
                 menu.Items.Add(new ToolStripSeparator());
-                void RefreshMode()
+                void RefreshStatus()
                 {
                     pause.Text = editor.Paused ? "변환 켜기" : "변환 끄기";
-                    universal.Checked = !editor.NotionOnly;
-                    legacy.Checked = editor.NotionOnly;
-                    icon.Text = "DevWords · " + (editor.Paused ? "꺼짐" : editor.NotionOnly ? "노션 전용" : "스페이스 두 번");
+                    icon.Text = "DevWords · " + (editor.Paused ? "꺼짐" : "켜짐 · 스페이스 두 번");
                     settings.SetValue("Paused",editor.Paused ? 1 : 0);
-                    settings.SetValue("NotionOnly",editor.NotionOnly ? 1 : 0);
                 }
-                pause.Click += (s,e) => { editor.Paused = !editor.Paused; RefreshMode(); };
-                universal.Click += (s,e) => { editor.NotionOnly = false; RefreshMode(); };
-                legacy.Click += (s,e) => { editor.NotionOnly = true; RefreshMode(); };
-                RefreshMode();
+                pause.Click += (s,e) => { editor.Paused = !editor.Paused; RefreshStatus(); };
+                RefreshStatus();
                 menu.Items.Add("용어 사전 편집", null, (s,e) => Process.Start("notepad.exe", "\"" + Terms + "\""));
                 menu.Items.Add("사전 다시 읽기", null, (s,e) => {
                     try { editor.Dictionary = new Engine(File.ReadAllText(Terms)); }

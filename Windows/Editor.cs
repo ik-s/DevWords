@@ -27,7 +27,6 @@ namespace DevWords
         [StructLayout(LayoutKind.Sequential)]
         struct Input { public uint Type; public Payload Payload; }
 
-        static readonly int[] Separators = { 32, 188, 190, 191, 186, 49, 57, 48, 219, 221 };
         static bool Down(int key) => (GetAsyncKeyState(key) & 0x8000) != 0;
         static bool Modified() => Down(17) || Down(18) || Down(91) || Down(92) || Down(1) || Down(2);
         static uint Stamp()
@@ -38,18 +37,16 @@ namespace DevWords
 
         public volatile Engine Dictionary;
         public volatile bool Paused;
-        public volatile bool NotionOnly;
         static readonly string[] Excluded = {
             "WindowsTerminal", "cmd", "conhost", "powershell", "pwsh", "mintty",
             "CredentialUIBroker", "LogonUI", "KeePass", "KeePassXC", "1Password", "Bitwarden"
         };
         readonly Thread worker;
         volatile bool stop;
-        public Editor(Engine engine, bool paused, bool notionOnly)
+        public Editor(Engine engine, bool paused)
         {
             Dictionary = engine;
             Paused = paused;
-            NotionOnly = notionOnly;
             worker = new Thread(Watch) { IsBackground = true };
             worker.SetApartmentState(ApartmentState.MTA);
             worker.Start();
@@ -59,7 +56,7 @@ namespace DevWords
         void Watch()
         {
             IntPtr previous = IntPtr.Zero;
-            bool target = false, pressed = false, legacy = NotionOnly;
+            bool target = false, pressed = false;
             uint first = 0;
             while (!stop)
             {
@@ -68,38 +65,36 @@ namespace DevWords
                 {
                     if (Paused || stop) { first = 0; pressed = false; continue; }
                     var window = GetForegroundWindow();
-                    if (window != previous || legacy != NotionOnly)
+                    if (window != previous)
                     {
                         first = 0;
                         pressed = target = false;
                         previous = IntPtr.Zero;
-                        legacy = NotionOnly;
                         GetWindowThreadProcessId(window, out int pid);
                         if (pid == 0) continue;
                         using (var p = Process.GetProcessById(pid))
                         {
                             string name = p.ProcessName;
-                            target = legacy ? string.Equals(name,"Notion",StringComparison.OrdinalIgnoreCase)
-                                : !Array.Exists(Excluded, x => string.Equals(x,name,StringComparison.OrdinalIgnoreCase));
+                            target = !Array.Exists(Excluded, x => string.Equals(x,name,StringComparison.OrdinalIgnoreCase));
                         }
                         previous = window;
                     }
                     if (!target) continue;
-                    bool now = legacy ? Array.Exists(Separators, Down) : Down(32);
+                    bool now = Down(32);
                     bool released = pressed && !now;
                     pressed = now;
-                    if (Modified() || (!legacy && Down(16))) { first=0; continue; }
+                    if (Modified() || Down(16)) { first=0; continue; }
                     if (!released) continue;
                     var stamp = Stamp();
-                    if (!legacy && (first == 0 || unchecked(stamp-first) > 800))
+                    if (first == 0 || unchecked(stamp-first) > 800)
                     {
                         first = stamp;
                         continue;
                     }
                     first = 0;
                     Thread.Sleep(30);
-                    if (stamp != 0 && stamp == Stamp() && !Paused && !stop && legacy == NotionOnly
-                        && window == GetForegroundWindow()) Correct(window, stamp, legacy);
+                    if (stamp != 0 && stamp == Stamp() && !Paused && !stop
+                        && window == GetForegroundWindow()) Correct(window, stamp);
                 }
                 catch (Exception) { first = 0; /* Focused window or text provider was closed. */ }
             }
@@ -111,7 +106,7 @@ namespace DevWords
                 && Automation.Compare(element, AutomationElement.FocusedElement);
         }
 
-        void Correct(IntPtr window, uint stamp, bool legacy)
+        void Correct(IntPtr window, uint stamp)
         {
             var element = AutomationElement.FocusedElement;
             if (element == null || !Equals(element.GetCurrentPropertyValue(AutomationElement.IsPasswordProperty, true), false) || !element.Current.IsEnabled || !element.Current.HasKeyboardFocus) return;
@@ -127,8 +122,7 @@ namespace DevWords
             prefix.MoveEndpointByUnit(TextPatternRangeEndpoint.Start, TextUnit.Character, -48);
             var text = prefix.GetText(128);
             string before, after;
-            if (!(legacy ? Dictionary.Match(text, out before, out after)
-                         : Dictionary.DoubleSpace(text, out before, out after))) return;
+            if (!Dictionary.DoubleSpace(text, out before, out after)) return;
             var range = caret.Clone();
             range.MoveEndpointByUnit(TextPatternRangeEndpoint.Start, TextUnit.Character, -before.Length);
             if (range.GetText(-1) != before || !SameEditor(element, window, stamp) || Paused || stop) return;
@@ -136,11 +130,11 @@ namespace DevWords
             // Chromium can publish the new selection a few milliseconds later.
             for (int attempt = 0; attempt < 10; attempt++)
             {
-                if (legacy != NotionOnly || Paused || stop || !SameEditor(element, window, stamp)) return;
+                if (Paused || stop || !SameEditor(element, window, stamp)) return;
                 var selected = pattern.GetSelection();
                 if (selected.Length == 1 && selected[0].Compare(range) && selected[0].GetText(-1) == before)
                 {
-                    if (legacy != NotionOnly || Paused || stop || !SameEditor(element,window,stamp)) return;
+                    if (Paused || stop || !SameEditor(element,window,stamp)) return;
                     var input = new Input[2 * after.Length];
                     for (int i = 0; i < input.Length; i++)
                     {

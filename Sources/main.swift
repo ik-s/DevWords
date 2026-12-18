@@ -9,7 +9,8 @@ let dictionary = folder.appendingPathComponent("terms.txt")
 let bundled = Bundle.main.url(forResource: "terms", withExtension: "txt")!
 if CommandLine.arguments.contains("--self-test") {
   let sample = DictionaryEngine(try String(contentsOf: bundled, encoding: .utf8))
-  guard sample.match("피포는 ")?.1 == "fifo는 ", sample.match("랴래 ")?.1 == "fifo " else { exit(1) }
+  guard sample.doubleSpace("피포는  ")?.1 == "fifo는", sample.doubleSpace("랴래  ")?.1 == "fifo",
+    sample.doubleSpace("피포 ") == nil else { exit(1) }
   print("DevWords 사전 확인 완료")
   exit(0)
 }
@@ -35,7 +36,6 @@ do {
 var engine = DictionaryEngine("")
 let settings = UserDefaults.standard
 var enabled = !settings.bool(forKey: "paused")
-var notionOnly = settings.bool(forKey: "notionOnly")
 var firstSpace: (pid: pid_t, time: TimeInterval)?
 let excludedApps: Set<String> = [
   "com.apple.Terminal", "com.googlecode.iterm2", "com.apple.loginwindow",
@@ -46,7 +46,6 @@ func accepts(_ app: NSRunningApplication) -> Bool {
   guard app.processIdentifier != ProcessInfo.processInfo.processIdentifier,
     !IsSecureEventInputEnabled()
   else { return false }
-  if notionOnly { return app.bundleIdentifier == "notion.id" }
   return !excludedApps.contains(app.bundleIdentifier ?? "")
 }
 var monitor: Any?
@@ -98,7 +97,7 @@ func correct(_ pid: pid_t) {
   else { return }
   let n = min(48, r.location)
   guard let prefix = read(e, r.location - n, n),
-    let (before, after) = notionOnly ? engine.match(prefix) : engine.doubleSpace(prefix)
+    let (before, after) = engine.doubleSpace(prefix)
   else {
     return
   }
@@ -143,10 +142,8 @@ func correct(_ pid: pid_t) {
 var lastReady: String?
 func refresh() {
   let trusted = AXIsProcessTrusted()
-  bar.button?.title = !enabled ? "한→en ⏸" : !trusted ? "한→en!" : notionOnly ? "한→en N" : "한→en ②"
+  bar.button?.title = !enabled ? "한→en ⏸" : !trusted ? "한→en!" : "한→en ②"
   toggle.title = enabled ? "변환 끄기" : "변환 켜기"
-  universal.state = notionOnly ? .off : .on
-  legacy.state = notionOnly ? .on : .off
   if !enabled || !trusted {
     if let current = monitor {
       NSEvent.removeMonitor(current)
@@ -167,16 +164,12 @@ func refresh() {
         event.modifierFlags.intersection([.command, .option, .control]).isEmpty
       else { return }
       let pid = active.processIdentifier
-      if notionOnly {
-        guard [49, 43, 47, 44, 41, 18, 25, 29, 33, 30].contains(Int(event.keyCode)) else { return }
-      } else {
-        guard event.keyCode == 49, !event.modifierFlags.contains(.shift) else { return }
-        guard let previous, previous.pid == pid, event.timestamp > previous.time,
-          event.timestamp - previous.time <= 0.8
-        else {
-          firstSpace = (pid, event.timestamp)
-          return
-        }
+      guard event.keyCode == 49, !event.modifierFlags.contains(.shift) else { return }
+      guard let previous, previous.pid == pid, event.timestamp > previous.time,
+        event.timestamp - previous.time <= 0.8
+      else {
+        firstSpace = (pid, event.timestamp)
+        return
       }
       let task = DispatchWorkItem { correct(pid) }
       pending = task
@@ -195,13 +188,6 @@ class Actions: NSObject {
   @objc func pause(_ item: NSMenuItem) {
     enabled.toggle()
     settings.set(!enabled, forKey: "paused")
-    refresh()
-  }
-  @objc func choose(_ item: NSMenuItem) {
-    firstSpace = nil
-    pending?.cancel()
-    notionOnly = item === legacy
-    settings.set(notionOnly, forKey: "notionOnly")
     refresh()
   }
   @objc func edit() { NSWorkspace.shared.open(dictionary) }
@@ -243,14 +229,8 @@ func add(_ name: String, _ fn: Selector) {
   menu.addItem(item)
 }
 let toggle = NSMenuItem(title: "변환 끄기", action: #selector(Actions.pause(_:)), keyEquivalent: "")
-let universal = NSMenuItem(
-  title: "여러 앱 · 스페이스 두 번", action: #selector(Actions.choose(_:)), keyEquivalent: "")
-let legacy = NSMenuItem(
-  title: "노션 전용 · 공백 한 번 또는 문장부호", action: #selector(Actions.choose(_:)), keyEquivalent: "")
-for item in [toggle, universal, legacy] {
-  item.target = actions
-  menu.addItem(item)
-}
+toggle.target = actions
+menu.addItem(toggle)
 menu.addItem(.separator())
 add("용어 사전 편집", #selector(Actions.edit))
 add("사전 다시 읽기", #selector(Actions.reload))
